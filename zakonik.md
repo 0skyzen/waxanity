@@ -1494,7 +1494,111 @@ Každá osoba, která spáchá násilný čin nebo čin ohrožující lidský ž
 
 ---
 
-# ČÁST 9 – OBČANSKÝ ZÁKONÍK (CIVIL CODE – CC)
+# ČÁST 9 - OBCHODNÍ A PROFESNÍ KODEX (BUSINESS AND PROFESSIONS CODE – BPC)
+
+## HLAVA I. - STATE BAR ACT
+
+1. Veřejná korporace (Public Corporation – § 6001)
+ 
+(1) State Bar of San Andreas – je veřejnou korporací působící v rámci soudní moci státu a zřízenou za účelem regulace výkonu advokacie a ochrany veřejnosti.
+
+(2) Postavení organizace – State Bar of San Andreas je součástí soudního systému a vykonává své pravomoci pod dohledem Nejvyššího soudu San Andreas, který má konečnou autoritu nad přijímáním, regulací a disciplinárním řízením advokátů.
+
+(3) Řídící orgán – činnost State Baru je řízena správní radou (Board of Trustees), která odpovídá za správu organizace, plnění jejích zákonných povinností a dohled nad regulací právnické profese.
+
+2. Účel State Baru (Purpose of the State Bar – § 6002)
+
+(1) Ochrana veřejnosti (Protection of the Public) – hlavním účelem State Baru je ochrana veřejnosti prostřednictvím regulace výkonu advokacie, zajištění profesionální odpovědnosti advokátů a prosazování etických standardů právnické profese.
+
+(2) Regulace právnické profese (Regulation of the Legal Profession) – State Bar vykonává dohled nad přijímáním advokátů do praxe, stanovuje profesní pravidla a dohlíží na jejich dodržování.
+
+(3) Disciplinární pravomoci (Disciplinary Authority) – State Bar je oprávněn vyšetřovat porušení profesních povinností advokátů a vést disciplinární řízení v případech profesního pochybení nebo porušení zákona.
+
+(4) Dohled soudní moci (Judicial Oversight) – při plnění svých funkcí State Bar jedná pod dohledem Nejvyššího soudu San Andreas, který vykonává konečný dohled nad regulací advokátů a výkonem právnické profese.
+
+3. Členství (Membership – § 6003)
+
+(1) Každá osoba, která je oprávněna vykonávat advokacii ve státě Kalifornie, je členem State Bar of San Andreas.
+
+(2) Výkon advokacie na území státu je podmíněn členstvím ve State Baru a splněním všech požadavků stanovených zákonem a profesními předpisy.
+
+(3) Členové State Baru jsou povinni dodržovat profesní pravidla, etické standardy a další předpisy upravující výkon právnické profese a podléhají disciplinární pravomoci této organizace.
+
+4. Pravomoci a povinnosti (Powers and Duties – § 6007)  
+
+(1) State Bar of San Andreas je pověřen regulací výkonu advokacie ve státě Kalifornie a vykonává své pravomoci v souladu se zákonem a pod dohledem Nejvyššího soudu Kalifornie.
+
+(2) State Bar je odpovědný za dohled nad profesionálním chováním advokátů, za vyšetřování možného porušení profesních pravidel a za zahajování disciplinárních řízení proti advokátům.
+
+(3) Při výkonu svých pravomocí State Bar chrání veřejnost, podporuje spravedlivý výkon advokacie a zajišťuje dodržování etických a profesních standardů právnické profese.
+
+5. Správní rada (Board of Trustees – § 6010)
+
+(1) Řízení a správa State Bar of San Andreas je svěřena správní radě nazývané Board of Trustees.
+
+(2) Board of Trustees je odpovědná za správu, řízení a dohled nad činností State Bar a za plnění jeho zákonných povinností.
+
+(3) Správní rada vykonává své pravomoci v souladu se zákonem a pod dohledem Nejvyššího soudu San Andreas a přijímá opatření nezbytná pro řádné fungování a regulaci právnické profese ve státě.
+
+6. Volba / jmenování členů (Election / Appointment of Members – § 6013)
+
+(1) Členové Správní rady (Board of Trustees) jsou vybíráni prostřednictvím voleb a jmenování způsobem stanoveným zákonem.
+
+(2) Někteří členové jsou voleni členy State Bar of San Andreas, zatímco jiní jsou jmenováni příslušnými orgány veřejné moci.
+
+(3) Tento systém zajišťuje zastoupení jak advokátů, tak veřejnosti při řízení a správě State Bar.
+
+7. Správní pravomoci (Administrative Powers – § 6016) 
+
+(1) Správní rada (Board of Trustees) je oprávněna vykonávat administrativní pravomoci nezbytné pro řízení a správu State Bar of San Andreas.
+
+(2) Správní rada může přijímat pravidla, politiky a interní předpisy potřebné pro řádné fungování organizace a plnění jejích zákonných povinností.
+
+(3) Při výkonu těchto pravomocí Board of Trustees zajišťuje efektivní správu, dohled nad činností State Bar a podporu regulace právnické profese ve státě San Andreas.
+
+8. Pravidla Profesní Etiky (Rules of Professional Conduct – § 6077)
+
+(1) Správní rada (Board of Trustees) je oprávněna přijímat a navrhovat pravidla profesního chování advokátů známá jako Pravidla Profesní Etiky (Rules of Professional Conduct).
+
+(2) Tato pravidla upravují etické povinnosti advokátů při výkonu právnické profese v San Andreas.
+
+(3) Přijatá pravidla podléhají schválení Nejvyšším soudem San Andreas a po schválení jsou závazná pro všechny advokáty registrované u State Bar of San Andreas.
+
+9. Povinnosti advokátů (Duties of Attorneys – § 6078)
+
+(1) Advokát je povinen podporovat respekt k zákonům a k soudům a jednat čestně při výkonu právnické profese.
+
+(2) Advokát musí plnit své profesní povinnosti svědomitě, zachovávat důvěrnost informací klienta a jednat v jeho nejlepším zájmu v mezích zákona.
+
+(3) Advokát je rovněž povinen dodržovat pravidla profesního chování a etické standardy stanovené State Bar of San Andreas a Nejvyšším soudem San Andreas.
+
+10. Disciplinární systém (Discipline System – § 6079)
+
+(1) State Bar of San Andreas je odpovědný za vyšetřování stížností na advokáty a za zahajování disciplinárních řízení v případech možného porušení zákona nebo profesních pravidel.
+
+(2) Disciplinární systém slouží k zajištění odpovědnosti advokátů a k ochraně veřejnosti před neetickým nebo neprofesionálním jednáním.
+
+(3) O konečných disciplinárních opatřeních, včetně pozastavení výkonu advokacie nebo vyškrtnutí ze seznamu advokátů, rozhoduje Nejvyšší soud San Andreas.
+
+11. Oznamování profesního pochybení (Reporting of Misconduct – § 6086.1)
+
+(1) State Bar of San Andreas je oprávněn přijímat a vyšetřovat oznámení týkající se možného profesního pochybení advokátů.
+
+(2) Osoby, včetně soudů a dalších orgánů veřejné moci, mohou oznámit jednání advokáta, které může představovat porušení zákona nebo profesních pravidel.
+
+(3) Na základě těchto oznámení může State Bar zahájit vyšetřování a případně disciplinární řízení v souladu s platnými právními předpisy.
+
+12. Fond ochrany klientů (Client Security Fund – § 6086.10) 
+
+(1) State Bar of San Andreas spravuje fond nazývaný Client Security Fund, jehož účelem je odškodnění klientů, kteří utrpěli finanční ztrátu v důsledku nepoctivého jednání advokáta.
+
+(2) Fond je financován zejména z příspěvků advokátů registrovaných u State Bar of San Andreas a z dalších zdrojů stanovených zákonem.
+
+(3) Náhrada z fondu může být poskytnuta klientům, kteří prokážou, že jejich finanční ztráta vznikla v důsledku zpronevěry, podvodu nebo jiného nepoctivého jednání advokáta.
+
+---
+
+# ČÁST 10 – OBČANSKÝ ZÁKONÍK (CIVIL CODE – CC)
 
 ## HLAVA I. – OBECNÁ USTANOVENÍ 
 
@@ -1649,7 +1753,7 @@ Každá osoba, která spáchá násilný čin nebo čin ohrožující lidský ž
      (b) Soudní zákaz (Injunction) – soudní příkaz zakazující určité jednání nebo nařizující jeho zastavení.
      (c) Restituce (Restitution) – vrácení neoprávněně získaného prospěchu poškozené straně.
 
-# ČÁST 10 – ZÁKONÍK PRÁCE (LABOR CODE - LC)
+# ČÁST 11 – ZÁKONÍK PRÁCE (LABOR CODE - LC)
 
 ## HLAVA I. – OBECNÁ USTAVENÍ
 
@@ -1802,7 +1906,7 @@ Každá osoba, která spáchá násilný čin nebo čin ohrožující lidský ž
 
 ---
 
-# ČÁST 11 – OBCHODNÍ ZÁKONÍK (COMMERCIAL CODE – COC)
+# ČÁST 12 – OBCHODNÍ ZÁKONÍK (COMMERCIAL CODE – COC)
 
 ## HLAVA I. – OBECNÁ USTAVENOVENÍ 
 
@@ -1905,7 +2009,7 @@ Každá osoba, která spáchá násilný čin nebo čin ohrožující lidský ž
 
 ---
 
-# ČÁST 12 – ZÁKON O LETECTVÍ A PILOTNÍCH LICENCÍCH (FLIGHT AND AVIATION CODE – FAC)
+# ČÁST 13 – ZÁKON O LETECTVÍ A PILOTNÍCH LICENCÍCH (FLIGHT AND AVIATION CODE – FAC)
 
 ## HLAVA I. – LETECKÝ PROVOZ A PILOTNÍ LICENCE
 
@@ -2050,7 +2154,7 @@ Každá osoba, která spáchá násilný čin nebo čin ohrožující lidský ž
 
 ---
 
-# ČÁST 13 – ZÁKON O LOVU A OCHRANĚ PŘÍRODY (FISH AND GAME CODE – FSG)
+# ČÁST 14 – ZÁKON O LOVU A OCHRANĚ PŘÍRODY (FISH AND GAME CODE – FSG)
 
 ## HLAVA I. – LOVECKÝ PRŮKAZ A POVOLENKY
 
@@ -2093,17 +2197,17 @@ Každá osoba, která spáchá násilný čin nebo čin ohrožující lidský ž
 
 ---
 
-# ČÁST 14 – VYHLÁŠKY
+# ČÁST 15 – VYHLÁŠKY
 
 ## Vyhláška č. 1 Sb. 2/2025 – Registrace podnikatelské činnosti
 (1) Ten, kdo na území státu San Andreas vykonává podnikatelskou činnost bez řádné registrace u příslušného úřadu státní správy, bude potrestán odebráním podnikatelské licence a peněžitým trestem ve výši 50.000$.
 
 (2) Odnětím svobody od 5 do 10 let a pokutou ve výši 150.000$ bude pachatel potrestán, spáchá-li čin uvedený v odstavci (1):
-     (a) bez jakékoli platné podnikatelské licence,
-     (b) opakovaně,
-     (c) způsobí-li takovým činem značnou hospodářskou škodu,
-     (d) způsobí-li takovým činem škodu velkého rozsahu, nebo
-     (e) způsobí-li takovým činem újmu na zdraví osoby nebo smrt.
+     a) bez jakékoli platné podnikatelské licence,
+     b) opakovaně,
+     c) způsobí-li takovým činem značnou hospodářskou škodu,
+     d) způsobí-li takovým činem škodu velkého rozsahu, nebo
+     e) způsobí-li takovým činem újmu na zdraví osoby nebo smrt.
 
 (3) Vyhláška se nevztahuje na činnosti prováděné státními orgány nebo veřejnoprávními institucemi, které podnikají v rámci výkonu své zákonné působnosti.
 
@@ -2111,9 +2215,9 @@ Každá osoba, která spáchá násilný čin nebo čin ohrožující lidský ž
 (1) Ten, kdo je vlastníkem obydlí nebo jiného bytového prostoru na území státu San Andreas a nezaregistruje tuto nemovitost u příslušného úřadu státní správy nejpozději do 30.09.2025 do 23:59, bude potrestán odebráním práva nakládat s nemovitostí a peněžitým trestem ve výši 1.000$.
 
 (2) Odnětím svobody od 6 měsíců do 1 léta a pokutou ve výši 50.000$ bude pachatel potrestán, spáchá-li čin uvedený v odstavci (1):
-     (a) opakovaně,
-     (b) způsobí-li takovým činem značnou škodu,
-     (c) způsobí-li takovým činem újmu na zdraví osoby nebo smrt
+     a) opakovaně,
+     b) způsobí-li takovým činem značnou škodu,
+     c) způsobí-li takovým činem újmu na zdraví osoby nebo smrt
 
 (3) Vyhláška se nevztahuje na státní či městské orgány provádějící úřední evidenci nemovitostí z důvodu vyšetřování, krizového řízení nebo záchranných prací.
 
@@ -2121,12 +2225,12 @@ Každá osoba, která spáchá násilný čin nebo čin ohrožující lidský ž
 (1) Ten, kdo na území státu San Andreas prodává, drží nebo distribuuje střelné zbraně či střelivo bez platné licence vydané státem, bude potrestán odebráním veškerých zbraní a peněžitým trestem ve výši do 100.000$.
 
 (2) Odnětím svobody od 8 do 15 let a pokutou ve výši do 250.000$ bude pachatel potrestán, spáchá-li čin uvedený v odstavci (1):
-     (a) opakovaně,
-     (b) prodá-li vojenské nebo těžké zbraně (kulomety, vrhače granátů) civilní osobě,
-     (c) prodá-li zbraň osobě mladší 21 let, osobě s trestním záznamem nebo bez platného zbrojního průkazu,
-     (d) přechovává či prodává střelivo zakázaného typu (granátová munice, střelivo pro těžké zbraně, expanzní, průbojná, výbušná, zápalná nebo jiná speciální
+     a) opakovaně,
+     b) prodá-li vojenské nebo těžké zbraně (kulomety, vrhače granátů) civilní osobě,
+     c) prodá-li zbraň osobě mladší 21 let, osobě s trestním záznamem nebo bez platného zbrojního průkazu,
+     d) přechovává či prodává střelivo zakázaného typu (granátová munice, střelivo pro těžké zbraně, expanzní, průbojná, výbušná, zápalná nebo jiná speciální
 munice),
-     (e) způsobí-li takovým činem značnou škodu, škodu velkého rozsahu, újmu na zdraví osoby nebo smrt.
+     e) způsobí-li takovým činem značnou škodu, škodu velkého rozsahu, újmu na zdraví osoby nebo smrt.
 
 (3) Každá civilní osoba může nakoupit nejvýše sto kusů nábojů na jednu palnou zbraň za den a u sebe nebo při sobě přechovávat maximálně sto-padesát nábojů běžného typu. Překročení těchto limitů je samostatnou infrakcí s pokutou 1.000 až 3.000$ a okamžitým odebráním nadlimitní munice.
 
@@ -2136,10 +2240,10 @@ munice),
 (1) Ten, kdo na území státu San Andreas drží, prodává nebo používá výbušniny bez platné licence vydané státem, bude potrestán odebráním veškerých výbušnin a peněžitým trestem do výše nepřevyšující částku 150.000$.
 
 (2) Odnětím svobody od 10 do 20 let a pokutou ve výši 300.000$ bude pachatel potrestán, spáchá-li čin uvedený v odstavci (1):
-     (a) opakovaně,
-     (b) prodá nebo přechovává ruční granáty, nálože (C4, TNT), nástražné výbušné systémy, zápalné lahve či improvizované výbušniny,
-     (c) přechovává pyrotechniku (petardy, ohňostroje) v množství přesahujícím deset kusů,
-     (d) způsobí-li takovým činem značnou škodu, škodu velkého rozsahu, újmu na zdraví osoby nebo smrt.
+     a) opakovaně,
+     b) prodá nebo přechovává ruční granáty, nálože (C4, TNT), nástražné výbušné systémy, zápalné lahve či improvizované výbušniny,
+     c) přechovává pyrotechniku (petardy, ohňostroje) v množství přesahujícím deset kusů,
+     d) způsobí-li takovým činem značnou škodu, škodu velkého rozsahu, újmu na zdraví osoby nebo smrt.
 
 (3) Vyhláška se nevztahuje na státní bezpečnostní složky při plnění služebních povinností a oficiálních operací.
 
@@ -2167,19 +2271,19 @@ munice),
 (1) Kdo úmyslně zahaluje svůj obličej, aby tak znemožnil svojí identifikaci před orgánem veřejné moci bude potrestán peněžitým trestem ve výši 2.000$.
 
 (2) Odnětím svobody od 1 do 2 let a pokutou ve výši 6.000$ bude pachatel potrestán, spáchá-li čin uvedený v odstavci (1)
-     (a) opětovně, nebo
-     (b) jako člen organizované skupiny
+     a) opětovně, nebo
+     b) jako člen organizované skupiny
 
 ## Vyhláška č. 10 Sb. 3/2022 – Nízký průlet v helikoptéře / letadle nad městem
 (1) Ten, kdo úmyslně proletí nízko nad obydlenou částí nebo setrvá v nízké letové hladině bude potrestán odebráním letecké licence a peněžitým trestem ve výši 150.000$.
 
 (2) Odnětím svobody od 15 do 25 let a pokutou ve výši 150.000$ bude pachatel potrestán, spáchá-li čin uvedený v odstavci (1)
-     (a) bez letecké licence
-     (b) opakovaně
-     (c) pod vlivem psychotropní látky
-     (d) způsobí-li takovým činem značnou škodu,
-     (e) způsobí-li takovým činem škodu velkého rozsahu nebo,
-     (f) způsobí-li takovým činem újmu na zdraví osoby nebo smrt.
+     a) bez letecké licence
+     b) opakovaně
+     c) pod vlivem psychotropní látky
+     d) způsobí-li takovým činem značnou škodu,
+     e) způsobí-li takovým činem škodu velkého rozsahu nebo,
+     f) způsobí-li takovým činem újmu na zdraví osoby nebo smrt.
 
 (3) Vyhláška se nevztahuje na helikoptéry IZS, které jsou nuceny prolétat co nejblíže místa nehody, či pátrání.
 
@@ -2187,12 +2291,12 @@ munice),
 (1) Ten, kdo úmyslně přistane mimo vyhrazené místo určené pro přistání helikoptéry či letadla bude potrestán odebráním letecké licence a peněžitým trestem ve výši 100.000$.
 
 (2) Odnětím svobody od 10 do 15 let a pokutou ve výši 100.000$ bude pachatel potrestán, spáchá-li čin uvedený v odstavci (1)
-     (a) bez letecké licence
-     (b) opakovaně
-     (c) pod vlivem psychotropní látky
-     (d) způsobí-li takovým činem značnou škodu,
-     (e) způsobí-li takovým činem škodu velkého rozsahu nebo,
-     (f) způsobí-li takovým činem těžkou újmu na zdraví osoby nebo smrt.
+     a) bez letecké licence
+     b) opakovaně
+     c) pod vlivem psychotropní látky
+     d) způsobí-li takovým činem značnou škodu,
+     e) způsobí-li takovým činem škodu velkého rozsahu nebo,
+     f) způsobí-li takovým činem těžkou újmu na zdraví osoby nebo smrt.
 
 (3) Vyhláška se nevztahuje na helikoptéry IZS, které jsou nuceny přistávat co nejblíže místa nehody, či pátrání. Dále na zelený ostrůvek u nemocnice, který je pro potřebu EMS využíván z důvodu absence heliportu.
 
@@ -2200,26 +2304,26 @@ munice),
 (1) Ten, kdo na území státu San Andreas provozuje podnik bez platného potvrzení o zajištění požární ochrany, bude potrestán odebráním podnikatelské licence a peněžitým trestem ve výši 150.000$.
 
 (2) Odnětím svobody od 6 měsíců do 5 let a pokutou až do výše 500.000$ bude pachatel potrestán, spáchá-li čin uvedený v odstavci (1):
-     (a) opakovaně,
-     (b) úmyslně zamezí vstupu inspektora požární ochrany,
-     (c) provozuje podnik s vědomím, že chybí funkční hasicí přístroje, požární signalizace nebo volné únikové cesty,
-     (d) způsobí takovým činem značnou škodu, škodu velkého rozsahu, újmu na zdraví osoby nebo smrt.
+     a) opakovaně,
+     b) úmyslně zamezí vstupu inspektora požární ochrany,
+     c) provozuje podnik s vědomím, že chybí funkční hasicí přístroje, požární signalizace nebo volné únikové cesty,
+     d) způsobí takovým činem značnou škodu, škodu velkého rozsahu, újmu na zdraví osoby nebo smrt.
 
 (3) Každý podnik je povinen:
-     (a) vybavit prostory funkčními hasicími přístroji a požární signalizací,
-     (b) mít dostatečně vyznačené a volné únikové cesty,
-     (c) provádět minimálně jednou ročně revizi zařízení a školení zaměstnanců,
-     (d) uchovávat záznamy o kontrolách k nahlédnutí inspektoru požární ochrany,
-     (e) doložit splnění povinností nejpozději do třiceti dnů od vzniku podniku a stávající podniky do dvou měsíců od založení podnikatelské činnosti.
+     a) vybavit prostory funkčními hasicími přístroji a požární signalizací,
+     b) mít dostatečně vyznačené a volné únikové cesty,
+     c) provádět minimálně jednou ročně revizi zařízení a školení zaměstnanců,
+     d) uchovávat záznamy o kontrolách k nahlédnutí inspektoru požární ochrany,
+     e) doložit splnění povinností nejpozději do třiceti dnů od vzniku podniku a stávající podniky do dvou měsíců od založení podnikatelské činnosti.
 
 (4) Inspektor požární ochrany je oprávněn provádět pravidelné i mimořádné kontroly podniků a v případě zjištění nedostatků uložit:
-     (a) nápravná opatření s lhůtou,
-     (b) finanční pokutu,
-     (c) dočasné uzavření provozovny do odstranění závad.
+     a) nápravná opatření s lhůtou,
+     b) finanční pokutu,
+     c) dočasné uzavření provozovny do odstranění závad.
 
 (5) Tato vyhláška nabývá účinnosti dnem zveřejnění ve státě San Andreas a ruší veškeré dřívější předpisy o požární ochraně podniků.
 
-# ČÁST 15 – DODATKY K ÚSTAVĚ STÁTU SAN ANDREAS
+# ČÁST 16 – DODATKY K ÚSTAVĚ STÁTU SAN ANDREAS
 
 ## 1. Svoboda vyznání, tisku, projevu, právo lidu pokojně se shromažďovat a právo podávat státním orgánům žádosti o nápravu křivd
 (1) Zákonodárný sbor San Andreas nesmí vydávat zákony zavádějící nějaké náboženství nebo zákony, které by zakazovaly svobodné vyznávání nějakého náboženství; právě tak nesmí vydávat zákony omezující svobodu slova nebo tisku, právo lidu pokojně se shromažďovat a právo podávat státním orgánům žádosti o nápravu křivd.
