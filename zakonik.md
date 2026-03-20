@@ -119,23 +119,23 @@
 
 | Licence | Popis | Cena |
 | --- | --- | --- |
-| L-1 | Podnikanie / samostatná činnosť (Business / self-employment) | 3 5000 $ |
-| L-2 | Alkohol – predaj a distribúcia (Alcohol – sale and distribution) | 2 500 $ |
-| L-2/1 | Výroba alkoholických nápojov (Manufacture of alcoholic beverages) | 2 500 $ |
-| L-3 | Tabak – predaj a distribúcia (Tobacco – sale and distribution) | 2 000 $ |
-| L-4 | Reštaurácie / stravovacie služby (Restaurants / food services) | 2 000 $ |
-| L-5 | Mediálna produkcia (Media production) | 2 000 $ |
-| L-6 | Oprava a údržba vozidiel (Vehicle repair and maintenance) | 2 000 $ |
-| L-7 | Predaj vozidiel / aukcie (Vehicle sales / auctions) | 2 500 $ |
-| L-8 | Nočný klub / strip club (Nightclub / strip club) | 2 000 $ |
-| L-9 | Bar / hospoda (Bar / tavern) | 2 000 $ |
-| L-10 | Farma / chov zvierat (Farm / animal husbandry) | 2 000 $ |
+| L-1 | Podnikanie / samostatná činnosť (Business / self-employment) | 30 000 $ |
+| L-2 | Alkohol – predaj a distribúcia (Alcohol – sale and distribution) | 30 000 $ |
+| L-2/1 | Výroba alkoholických nápojov (Manufacture of alcoholic beverages) | 45 000 $ |
+| L-3 | Tabak – predaj a distribúcia (Tobacco – sale and distribution) | 40 000 $ |
+| L-4 | Reštaurácie / stravovacie služby (Restaurants / food services) | 30 000 $ |
+| L-5 | Mediálna produkcia (Media production) | 15 000 $ |
+| L-6 | Oprava a údržba vozidiel (Vehicle repair and maintenance) | 50 000 $ |
+| L-7 | Predaj vozidiel / aukcie (Vehicle sales / auctions) | 75 000 $ |
+| L-8 | Nočný klub / strip club (Nightclub / strip club) | 45 000 $ |
+| L-9 | Bar / hospoda (Bar / tavern) | 45 000 $ |
+| L-10 | Farma / chov zvierat (Farm / animal husbandry) | 10 000 $ |
 
 ---
 
 # ČÁST 1 – ZÁKON O USTANOVENÍ STÁTNÍCH SLOŽEK (LAW ENFORCEMENT AND PUBLIC SAFETY)
 
-## HLAVA I. – Státní složky
+## HLAVA I. – STÁTNÍ SLOŽKY
 
 1. Law Enforcement Agency (LEA)
 
@@ -201,7 +201,7 @@
 
 # ČÁST 2 – ZÁKON O ZBRANÍCH (FIREARMS ACT)
 
-## HLAVA I. – Zbraně a zbrojní licence
+## HLAVA I. – ZBRANĚ A ZBROJNÍ LICENCE
 
 1. Definice pojmů (Definitions)
 
@@ -249,7 +249,7 @@
 
 # ČÁST 3 – ZÁKON O OZBROJENÝCH SLOŽKÁCH (LAW ENFORCEMENT AGENCIES)
 
-## HLAVA I. – Pravomoci a povinnosti ozbrojených složek
+## HLAVA I. – PRAVOMOCI A POVINNOSTI OZBROJENÝCH SLOŽEK
 
 1. Zdvořilost (Professional Conduct)
 
@@ -443,7 +443,7 @@
 
 # ČÁST 4 – ZÁKON O SOUDNICTVÍ A STÁTNÍ SPRÁVĚ (JUDICIARY AND STATE ADMINISTRATION)
 
-## HLAVA I. – Department of Justice a soudní řízení
+## HLAVA I. – DEPARTMENT OF JUSTICE A SOUDNÍ ŘÍZENÍ
 
 1. Zásady činnosti Department of Justice (DoJ – Scope of Authority)
 
@@ -540,7 +540,7 @@
 
 # čÁST 5 – LICENSING CODE OF THE STATE OF SAN ANDREAS
 
-## HLAVA I. – LICENCE A PODNIKÁNÍ
+## HLAVA II. – LICENCE A PODNIKÁNÍ
 
 1. Základní pojmy a druhy licencí (Definitions and Types of Licenses)
 
@@ -555,18 +555,18 @@
 (4) Poplatky za licence (SVČ) jsou následující:
 
 | Licence | Popis | Cena |
-|----------|-------|------|
-| L-1 | Podnikání / samostatná činnost | 2 000 $ |
-| L-2 | Alkohol – prodej a distribuce | 1 500 $ |
-| L-2/1 | Výroba alkoholických nápojů | 1 500 $ |
-| L-3 | Tabák – prodej a distribuce | 1 000 $ |
-| L-4 | Restaurace / stravovací služby | 1 000 $ |
-| L-5 | Mediální produkce | 1 000 $ |
-| L-6 | Oprava a údržba vozidel | 1 000 $ |
-| L-7 | Prodej vozidel / aukce | 1 500 $ |
-| L-8 | Noční klub / strip club | 1 000 $ |
-| L-9 | Bar / hospoda | 1 000 $ |
-| L-10 | Farma / chov zvířat | 1 000 $ |
+| --- | --- | --- |
+| L-1 | Podnikanie / samostatná činnosť (Business / self-employment) | 30 000 $ |
+| L-2 | Alkohol – predaj a distribúcia (Alcohol – sale and distribution) | 30 000 $ |
+| L-2/1 | Výroba alkoholických nápojov (Manufacture of alcoholic beverages) | 45 000 $ |
+| L-3 | Tabak – predaj a distribúcia (Tobacco – sale and distribution) | 40 000 $ |
+| L-4 | Reštaurácie / stravovacie služby (Restaurants / food services) | 30 000 $ |
+| L-5 | Mediálna produkcia (Media production) | 15 000 $ |
+| L-6 | Oprava a údržba vozidiel (Vehicle repair and maintenance) | 50 000 $ |
+| L-7 | Predaj vozidiel / aukcie (Vehicle sales / auctions) | 75 000 $ |
+| L-8 | Nočný klub / strip club (Nightclub / strip club) | 45 000 $ |
+| L-9 | Bar / hospoda (Bar / tavern) | 45 000 $ |
+| L-10 | Farma / chov zvierat (Farm / animal husbandry) | 10 000 $ |
 
 (5) Department of Justice (DoJ) si vyhrazuje právo změnit poplatky stanovené v tomto oddíle bez předchozího oznámení.
 
@@ -1213,9 +1213,108 @@ až 1 000 $.
 (1) Každá osoba, která úmyslně odstraní, změní, pozmění nebo jinak manipuluje s identifikačním číslem vozidla (VIN) za účelem podvodu, skrytí identity vozidla nebo obcházení zákona, je vinna zločinem trestaným pokutou až 10 000 $ a odnětím svobody na 16 měsíců, 2 nebo 3 roky, přičemž soud může uložit odebrání řidičského oprávnění, náhradu škody a připočtení přitěžujících okolností, například opakovanou manipulaci nebo propojení s kriminální činností.
 
 251. Nepředložení řidičského průkazu (Failing to Present a Driver´s License - VEH § 12951)
+
 (1) Každá osoba, která není schopna předložit řidičský průkaz při zákonné dopravní kontrole, ale řídí s platným oprávněním, je vinna dopravním přestupkem trestaným pokutou až 500 $.
 
 (2) Každá osoba, která řídí vozidlo bez platného řidičského průkazu, případně po odebrání oprávnění nebo při zákazech řízení, je vinna přečinem trestaným pokutou až 1 000 $ a/nebo odnětím svobody až na 6 měsíců, přičemž soud může uložit zákaz řízení, podmíněný trest a povinný bezpečnostní program.
+
+252. Úpravy vozidel (Vehicle Modifications – VEH § 2700)
+
+(1) Každé motorové vozidlo registrované ve státě San Andreas musí být udržováno v souladu s právními předpisy o bezpečnosti, emisích a technickém stavu.
+
+(2) Úpravy vozidla jsou povoleny pouze tehdy, pokud:
+     (a) neohrožují bezpečnost řidiče, cestujících ani ostatních účastníků silničního provozu,
+     (b) neporušují limity emisí nebo hlučnosti stanovené zákonem,
+     (c) odpovídají standardům viditelnosti a osvětlení, včetně povolení světel, reflexních prvků a skel,
+     (d) nejsou zakázány speciálními ustanoveními San Andreas Vehicle Code.
+
+(3) Nepovolené úpravy zahrnují mimo jiné:
+     (a) Zatmavení skel, které brání viditelnosti řidiče nebo identifikaci vozidla,
+     (b) Instalace modrých nebo červených světel viditelných zepředu mimo vozidla oprávněných složek,
+     (c) Úpravy výfukového systému, které překračují limity hluku nebo emisí,
+     (d) Odstranění povinných bezpečnostních prvků, jako jsou airbagy, bezpečnostní pásy, brzdové systémy, nebo bezpečnostní systémy pro děti (child safety),
+     (e) Nelegální snížení nebo zvýšení podvozku, které ohrožuje stabilitu vozidla nebo bezpečnost na silnici,
+     (f) Použití neoriginálních nebo necertifikovaných brzd, pneumatik či kol, které neodpovídají standardům výrobce vozidla,
+     (g) Nelegální světelné efekty, jako jsou stroboskopické světla, laserové paprsky nebo jiné blikající instalace, které mohou zmást ostatní řidiče,
+     (h) Nelegální výfukové trubky, přídavné kompresory nebo turbodmychadla, pokud překračují stanovený výkon a hlučnost,
+     (i) Instalace nelegálních sirén, reproduktorů, hlasových výstrah nebo PA systémů, které jsou vyhrazeny pouze pro orgány činné v trestním řízení,
+     (j) Odstranění katalyzátoru nebo emisních filtrů, které jsou povinné dle zákona.
+
+(4) Každý vlastník nebo provozovatel vozidla, který provede úpravy v rozporu s tímto paragrafem, může být vystaven pokutě až 5 000 $, odebrání vozidla z provozu, povinnosti vrátit vozidlo do legálního stavu, nebo jiným sankcím stanoveným zákonem.
+
+(5) Orgány činné v silničním provozu jsou oprávněny kontrolovat technický stav vozidla a provádět inspekce zaměřené na dodržování povolených úprav.
+
+253. Nelegální zatmavení oken vozidla (Unlawful Window Tinting – VEH § 26708)
+
+(1) Každá osoba, která provozuje motorové vozidlo s aplikovaným materiálem, fólií nebo jinou úpravou na čelním nebo předních bočních oknech vozidla, která omezuje nebo snižuje průhlednost skla v rozporu s požadavky zákona, je vinna dopravního přestupku.
+
+(2) Je zakázáno:
+     (a) umisťovat nebo aplikovat jakýkoli materiál na čelní sklo, který by bránil nebo omezoval výhled řidiče, s výjimkou úzkého horního pruhu povoleného výrobcem nebo zákonem,
+     (b) provozovat vozidlo, jehož přední boční okna nepropouštějí alespoň 70 % světla,
+     (c) používat zrcadlové, reflexní nebo jinak oslnivé fólie na oknech vozidla.
+
+(3) Zadní boční okna a zadní sklo mohou být zatmavena, pokud je vozidlo vybaveno minimálně dvěma zpětnými zrcátky, které poskytují řidiči dostatečný výhled za vozidlo.
+
+(4) Porušení tohoto ustanovení je trestáno pokutou až 250 $, přičemž soud může nařídit odstranění nelegální úpravy vozidla nebo provedení technické kontroly potvrzující soulad vozidla s právními předpisy.
+
+254. Neoprávněné použití modrého výstražného světla (Unauthorized Use of Blue Warning Light – VEH § 25258)
+
+(1) Každá osoba, která na motorovém vozidle instaluje, vlastní nebo používá modré výstražné světlo, aniž by bylo vozidlo oprávněným vozidlem složek veřejné bezpečnosti, je vinna dopravního přestupku.
+
+(2) Modré výstražné světlo je vyhrazeno výhradně pro vozidla policejních složek a jiných oprávněných orgánů činných v trestním řízení při výkonu jejich služebních povinností.
+
+(3) Je zakázáno:
+     (a) provozovat vozidlo vybavené modrým výstražným světlem, pokud k tomu osoba nemá zákonné oprávnění,
+     (b) používat modré světlo způsobem, který může vzbudit dojem, že vozidlo je policejním nebo jiným zásahovým vozidlem,
+     (c) instalovat nebo vystavovat modré světlo na civilním vozidle při provozu na veřejné komunikaci.
+
+(4) Porušení tohoto ustanovení je trestáno pokutou až 1 000 $ a/nebo odnětím svobody až na 6 měsíců, přičemž soud může nařídit odstranění nelegálního zařízení z vozidla.
+
+255. Neoprávněné použití červeného světla viditelného zepředu (Red Light Visible From the Front – VEH § 25252)
+
+(1) Každá osoba, která provozuje motorové vozidlo vybavené červeným světlem viditelným z přední části vozidla, aniž by se jednalo o oprávněné zásahové vozidlo, je vinna dopravního přestupku.
+
+(2) Červené světlo viditelné zepředu je vyhrazeno výhradně pro vozidla záchranných a bezpečnostních složek, zejména policejní vozidla, hasičská vozidla a vozidla zdravotnické záchranné služby při výkonu služby.
+
+(3) Je zakázáno:
+     (a) instalovat nebo používat červené světlo směřující dopředu na civilním vozidle,
+     (b) provozovat vozidlo s osvětlením, které může vzbudit dojem zásahového nebo nouzového vozidla,
+     (c) používat doplňkové osvětlení, které je zepředu viditelné jako červené výstražné světlo.
+
+(4) Porušení tohoto ustanovení je trestáno pokutou až 500 $, přičemž soud může nařídit odstranění nelegálního světelného zařízení z vozidla.
+
+256. Nelegální nebo nepovolené osvětlení vozidla (Unlawful Vehicle Lighting Equipment – VEH § 25100 a násl.)
+
+(1) Každá osoba, která provozuje motorové vozidlo vybavené osvětlením, které není povoleno zákonem nebo které je instalováno způsobem odporujícím právním předpisům o provozu vozidel, je vinna dopravního přestupku.
+
+(2) Motorové vozidlo smí být vybaveno pouze takovým osvětlením, které:
+     (a) odpovídá technickým požadavkům stanoveným zákonem,
+     (b) není oslnivé nebo jinak neohrožuje ostatní účastníky silničního provozu,
+     (c) není zaměnitelné s výstražným nebo zásahovým osvětlením vozidel složek veřejné bezpečnosti.
+
+(3) Je zakázáno zejména:
+     (a) instalovat nebo používat světla napodobující výstražná světla policejních, hasičských nebo záchranných vozidel,
+     (b) provozovat vozidlo s osvětlením, které oslňuje nebo jinak narušuje bezpečnost provozu,
+     (c) používat dodatečné osvětlení, které svým umístěním, barvou nebo intenzitou může uvést ostatní řidiče v omyl.
+
+(4) Porušení tohoto ustanovení je trestáno pokutou až 2 500 $, přičemž soud může nařídit odstranění nepovoleného osvětlení nebo uvedení vozidla do stavu odpovídajícího právním předpisům.
+
+257. Neohlášené nebo neschválené úpravy vozidla (Failure to Register Vehicle Modifications – VEH § 27156 / § 24002)
+
+(1) Každá osoba, která provede nebo provozuje motorové vozidlo s podstatnou technickou úpravou bez jejího řádného schválení nebo registrace s poplatkem u příslušného orgánu (tj. LSPD či LSSD), je vinna dopravního přestupku.
+
+(2) Za technickou úpravu vozidla se považuje zejména:
+     (a) změna výfukového nebo emisního systému vozidla,
+     (b) instalace výkonnostních úprav motoru,
+     (c) změna osvětlení, podvozku nebo konstrukčních částí vozidla,
+     (d) instalace dodatečných zařízení nebo komponentů, které mění původní technické vlastnosti vozidla.
+
+(3) Takové úpravy musí být:
+     (a) schváleny příslušným regulačním orgánem,
+     (b) registrovány nebo zaznamenány v evidenci vozidel, pokud to právní předpisy vyžadují,
+     (c) provedeny způsobem, který neporušuje emisní, bezpečnostní nebo technické normy.
+
+(4) Porušení tohoto ustanovení je trestáno pokutou až 2 500 $, přičemž soud může nařídit odstranění nepovolené úpravy, provedení technické kontroly nebo dočasné vyřazení vozidla z provozu.
 
 ---
 
@@ -1243,7 +1342,7 @@ až 1 000 $.
 
 (2) Každá osoba, která neoprávněně vlastní zakázanou zbraň, ale nezpůsobí její použití nebo hrozbu, je vinna přečinem trestaným pokutou až 1 000 $ a/nebo odnětím svobody až na 1 rok, přičemž soud může uložit podmíněný trest, zákaz držení zbraní a povinný program bezpečného zacházení se zbraní.
 
-(3) Každá osoba, která neoprávněně drží střelnou zbraň s úmyslem spáchat trestný čin, včetně přestupků s násilím, nebo je recidivista, je vinna zločinem trestaným pokutou až 10 000 $ a/nebo odnětím svobody ve státní věznici na 16 měsíců, 2 nebo 3 roky, přičemž soud může uložit odebrání práva vlastnit zbraň, další přitěžující okolnosti a podmínky po propuštění.
+(3) Každá osoba, která neoprávněně drží střelnou zbraň s úmyslem spáchat trestný čin, včetně přestupků s násilím, nebo je recidivista, je vinna zločinem trestaným pokutou až 10 000 $ a/nebo odnětím svobody ve státní věznici na 16 měsíců, 2 roky nebo až 5 let, přičemž soud může uložit odebrání práva vlastnit zbraň, další přitěžující okolnosti a podmínky po propuštění.
 
 403. Nedovolené používání přídavků na zbraň (Prohibited Weapon Accessories – PEN § 12020(a), § 12275)
 
@@ -1377,17 +1476,111 @@ V závažnějších případech může být uložen vyšší peněžitý trest a
 
 ---
 
-## HLAVA X. – OSTATNÍ TRESTNÉ ČINY
+## HLAVA X. – Zadržení a výslech osob
 
-800. Maření voleb (Election Interference - EC § 18540)
+850. Miranda Warning (Miranda Warning – § 3050)
+
+(1) Každá osoba zadržená orgánem činným v trestním řízení musí být před zahájením výslechu poučena o svých základních právech, pokud je výslech prováděn během zadržení nebo jiného omezení osobní svobody.
+
+(2) Poučení podle tohoto paragrafu musí obsahovat zejména následující informace:
+     (a) osoba má právo nevypovídat a odmítnout odpovídat na otázky,
+     (b) cokoliv, co osoba uvede, může být použito jako důkaz v trestním řízení před soudem,
+     (c) osoba má právo na přítomnost advokáta během výslechu,
+     (d) pokud si osoba nemůže advokáta dovolit, může jí být advokát ustanoven státem ex officio (court-appointed counsel), přičemž takový advokát je určen soudem nebo jiným příslušným orgánem veřejné moci za účelem zajištění práva na právní zastoupení v trestním řízení.
+
+(3) Pokud orgán činný v trestním řízení zahájí výslech bez předchozího poučení podle tohoto paragrafu, mohou být takto získaná prohlášení nebo důkazy považovány za nepřípustné v následném soudním řízení.
+
+(4) Povinnost poučení podle tohoto paragrafu se vztahuje pouze na výslech osoby, která je ve vazbě, zadržení nebo jinak omezená na osobní svobodě, a která je vyslýchána orgánem veřejné moci.
+
+(5) Výjimkou může být situace bezprostředního ohrožení života, zdraví nebo veřejné bezpečnosti, kdy je orgán činný v trestním řízení oprávněn položit nezbytné otázky bez předchozího poučení.
+
+(6) Porušení povinnosti stanovené v tomto paragrafu nezakládá samo o sobě trestní odpovědnost policisty, může však vést k nepoužitelnosti získaných důkazů nebo k disciplinárnímu řízení podle příslušných předpisů.
+
+851. Vzdání se práv (Waiver of Miranda Rights - § 3051)
+
+(1) Osoba může po udělení poučení podle Miranda Warning (Miranda Warning - § 3050) dobrovolně, vědomě a výslovně souhlasit s tím, že bude odpovídat na otázky orgánu činného v trestním řízení.
+
+(2) Takový souhlas musí být učiněn svobodně, bez nátlaku, hrozeb nebo slibů výhod.
+
+(3) Osoba může kdykoliv během výslechu své rozhodnutí změnit a uplatnit právo nevypovídat nebo požádat o přítomnost advokáta.
+
+852. Výslech během zadržení (Custodial Interrogation – § 3052)
+
+(1) Povinnost poučení podle Miranda Warning (Miranda Warning - § 3050) se vztahuje na výslech osoby, která je zadržena, zatčena nebo jinak omezená na osobní svobodě orgánem činným v trestním řízení.
+
+(2) Výslech zahrnuje jakékoli otázky nebo jednání orgánu veřejné moci, které je zaměřeno na získání výpovědi nebo přiznání k trestnému činu.
+
+(3) Pokud výslech proběhne bez předchozího poučení podle Miranda Warning (Miranda Warning - § 3050), může být takto získaná výpověď považována za nepřípustný důkaz v následném soudním řízení.
+
+853. Výjimky z poučení (Exceptions to Miranda Warning – § 3053)
+
+(1) Povinnost poučení podle Miranda Warning (Miranda Warning - § 3050) se nevztahuje na situace, kdy je nutné okamžitě získat informace k odvrácení bezprostředního ohrožení života, zdraví nebo veřejné bezpečnosti.
+
+(2) Otázky položené v takové situaci musí být omezeny pouze na informace nezbytné k odvrácení tohoto nebezpečí.
+
+(3) Po pominutí bezprostředního ohrožení musí být osoba před dalším výslechem poučena podle Miranda Warning (Miranda Warning - § 3050).
+
+---
+
+## HLAVA XI. – TRESTNÍ ŘÍZENÍ
+
+890. Dohoda o vině a trestu (Plea Bargain – § 3100)
+
+(1) Orgán činný v trestním řízení a obviněná osoba mohou uzavřít dohodu o vině a trestu (plea bargain), pokud je to v souladu se zákonem, zájmy spravedlnosti a ochranou práv obviněného.
+
+(2) Taková dohoda musí být učiněna svobodně, vědomě a výslovně, za účasti obhájce obviněného, a musí být schválena soudem.
+
+(3) Dohoda musí obsahovat alespoň tyto náležitosti:
+     (a) specifikace konkrétního obvinění, proti kterému se obviněný vzdává práva na soudní proces,
+     (b) navrhovaný trestní následek, včetně pokuty, vězení, podmíněného trestu nebo dalších sankcí,
+     (c) potvrzení, že obviněný byl informován o důsledcích vzdání se práva na soud,
+     (d) potvrzení účasti advokáta, včetně možnosti přidělení advokáta ex officio, pokud si obviněný advokáta nemůže dovolit,
+     (e) potvrzení, že dohoda bude závazná až po schválení soudem,
+     (f) případné doplňující podmínky, jako spolupráce s vyšetřovateli nebo odškodnění poškozeného.
+
+(4) Dohoda o vině a trestu se vztahuje na konkrétní obvinění a určený trestní následek, a její dodržení je závazné pouze po schválení soudem.
+
+(5) Soud má právo odmítnout dohodu, pokud by její naplnění bylo v rozporu s veřejným zájmem nebo by ohrozilo spravedlivý průběh řízení.
+
+(6) Porušení dohody ze strany obviněného nebo orgánu činného v trestním řízení může vést k jejímu zrušení soudem a pokračování původního řízení, případně uzavření nové dohody.
+
+891. Procedura schválení soudu (Court Approval Procedure – § 3101)
+
+(1) Po uzavření dohody o vině a trestu podá orgán činný v trestním řízení návrh soudu k jejímu schválení.
+
+(2) Soud provede přezkum obsahu dohody, zjistí, zda byla uzavřena svobodně a vědomě, a ověří, zda není v rozporu s veřejným zájmem nebo spravedlivým průběhem řízení.
+
+(3) Soud má právo dohodu schválit, odmítnout nebo požadovat její úpravu, pokud je to nezbytné pro zachování spravedlnosti.
+
+892. Práva obviněného při dohodě (Defendant’s Rights in Plea Bargaining – § 3102)
+
+(1) Obviněný má právo být informován o všech právních následcích vzdání se práva na soudní proces, včetně možného trestu a dopadů na budoucí řízení.
+
+(2) Obviněný má právo na přítomnost advokáta během vyjednávání a schvalování dohody.
+
+(3) Obviněný může kdykoliv během procesu vyjednávání odmítnout dohodu nebo požadovat její úpravu, pokud je to zákonně možné.
+
+893. Následky porušení dohody (Consequences of Breach – § 3103)
+
+(1) Porušení podmínek dohody ze strany orgánu činného v trestním řízení nebo obviněného může vést k jejímu zrušení soudem.
+
+(2) V případě zrušení dohody soud určí, zda bude pokračováno v původním řízení, nebo zda lze sjednat novou dohodu.
+
+(3) Porušení dohody nepředstavuje automaticky trestní odpovědnost orgánu činného v trestním řízení, může však být podnětem k disciplinárnímu nebo správnímu řízení.
+
+---
+
+## HLAVA XII. – OSTATNÍ TRESTNÉ ČINY
+
+950. Maření voleb (Election Interference - EC § 18540)
 
 (1) Každá osoba, která jakýmkoli způsobem zasahuje do činnosti volebních úředníků při konání voleb nebo při sčítání hlasů, anebo do práv voličů, a tím brání nebo se pokouší bránit spravedlivému a zákonnému průběhu voleb či sčítání hlasů, je vinna zločinem a může být potrestána pokutou až 10 000 $ a odnětím svobody na 16 měsíců, 2 roky nebo 3 roky.
 
-801. Agitace u voleb (Election Interference - EC § 319.5, § 18370)
+951. Agitace u voleb (Election Interference - EC § 319.5, § 18370)
 
 (1) Každá osoba, která jakýmkoli způsobem zasahuje do činnosti volebních úředníků při konání voleb nebo při sčítání hlasů, anebo do práv voličů, a tím brání nebo se pokouší bránit spravedlivému a zákonnému průběhu voleb či sčítání hlasů, je vinna zločinem, trestaným pokutou až 10 000 $ a odnětím svobody na 16 měsíců, 2 roky nebo 3 roky, přičemž soud může uložit také další přitěžující okolnosti, zákazy činnosti v budoucnu a podmínky po propuštění.
 
-809. Terorismus (Terrorism)
+952. Terorismus (Terrorism)
 
 (1)
 Každá osoba, která spáchá násilný čin nebo čin ohrožující lidský život či majetek, porušující trestní zákony Kalifornie, a to s úmyslem zastrašit civilní obyvatelstvo, ovlivnit politiku vlády či její rozhodování, nebo ohrozit veřejné instituce, je vinna zločinem, trestaným pokutou až 10 000 $ a odnětím svobody na 3, 5, 7 nebo více let až doživotí.
@@ -1556,7 +1749,23 @@ Každá osoba, která spáchá násilný čin nebo čin ohrožující lidský ž
 
 (3) Při výkonu těchto pravomocí Board of Trustees zajišťuje efektivní správu, dohled nad činností State Bar a podporu regulace právnické profese ve státě San Andreas.
 
-8. Pravidla Profesní Etiky (Rules of Professional Conduct – § 6077)
+8. Práva advokáta (Attorney Rights – § 6070)
+
+(1) Advokát licencovaný k výkonu právní praxe ve státě San Andreas má právo poskytovat právní služby, zastupovat klienty a vykonávat další činnosti spojené s právní praxí v souladu s tímto zákoníkem a dalšími právními předpisy.
+
+(2) Advokát je oprávněn zastupovat svého klienta před soudy, správními orgány a jinými orgány veřejné moci a činit jménem klienta právní úkony nezbytné k ochraně jeho práv a oprávněných zájmů.
+
+(3) Advokát má právo na důvěrnou komunikaci se svým klientem. Tato komunikace podléhá ochraně advokátního tajemství a nesmí být bez souhlasu klienta zpřístupněna třetím osobám, s výjimkou případů stanovených zákonem.
+
+(4) Advokát má právo na přiměřenou odměnu za poskytované právní služby, pokud není mezi advokátem a klientem sjednáno jinak.
+
+(5) Advokát má právo na přístup ke svému klientovi, který je zadržen, zatčen nebo jinak omezen na osobní svobodě, a to bez zbytečného odkladu, pokud tomu nebrání zákonné důvody nebo bezpečnostní opatření.
+
+(6) Advokát má při výkonu své profese právo vystupovat nezávisle a bez nepřiměřeného zásahu ze strany orgánů veřejné moci, pokud jedná v souladu se zákonem a profesními pravidly.
+
+(7) Výkon práv podle tohoto paragrafu se řídí pravidly stanovenými San Andreas Business and Professions Code a profesními předpisy vydanými State Bar of San Andreas.
+
+9. Pravidla Profesní Etiky (Rules of Professional Conduct – § 6077)
 
 (1) Správní rada (Board of Trustees) je oprávněna přijímat a navrhovat pravidla profesního chování advokátů známá jako Pravidla Profesní Etiky (Rules of Professional Conduct).
 
@@ -1564,7 +1773,7 @@ Každá osoba, která spáchá násilný čin nebo čin ohrožující lidský ž
 
 (3) Přijatá pravidla podléhají schválení Nejvyšším soudem San Andreas a po schválení jsou závazná pro všechny advokáty registrované u State Bar of San Andreas.
 
-9. Povinnosti advokátů (Duties of Attorneys – § 6078)
+10. Povinnosti advokátů (Duties of Attorneys – § 6078)
 
 (1) Advokát je povinen podporovat respekt k zákonům a k soudům a jednat čestně při výkonu právnické profese.
 
@@ -1572,7 +1781,7 @@ Každá osoba, která spáchá násilný čin nebo čin ohrožující lidský ž
 
 (3) Advokát je rovněž povinen dodržovat pravidla profesního chování a etické standardy stanovené State Bar of San Andreas a Nejvyšším soudem San Andreas.
 
-10. Disciplinární systém (Discipline System – § 6079)
+11. Disciplinární systém (Discipline System – § 6079)
 
 (1) State Bar of San Andreas je odpovědný za vyšetřování stížností na advokáty a za zahajování disciplinárních řízení v případech možného porušení zákona nebo profesních pravidel.
 
@@ -1580,7 +1789,7 @@ Každá osoba, která spáchá násilný čin nebo čin ohrožující lidský ž
 
 (3) O konečných disciplinárních opatřeních, včetně pozastavení výkonu advokacie nebo vyškrtnutí ze seznamu advokátů, rozhoduje Nejvyšší soud San Andreas.
 
-11. Oznamování profesního pochybení (Reporting of Misconduct – § 6086.1)
+12. Oznamování profesního pochybení (Reporting of Misconduct – § 6086.1)
 
 (1) State Bar of San Andreas je oprávněn přijímat a vyšetřovat oznámení týkající se možného profesního pochybení advokátů.
 
@@ -1588,7 +1797,7 @@ Každá osoba, která spáchá násilný čin nebo čin ohrožující lidský ž
 
 (3) Na základě těchto oznámení může State Bar zahájit vyšetřování a případně disciplinární řízení v souladu s platnými právními předpisy.
 
-12. Fond ochrany klientů (Client Security Fund – § 6086.10) 
+13. Fond ochrany klientů (Client Security Fund – § 6086.10) 
 
 (1) State Bar of San Andreas spravuje fond nazývaný Client Security Fund, jehož účelem je odškodnění klientů, kteří utrpěli finanční ztrátu v důsledku nepoctivého jednání advokáta.
 
@@ -1955,7 +2164,7 @@ Každá osoba, která spáchá násilný čin nebo čin ohrožující lidský ž
 6. Působnost a předmět části
 
 (1) Působnost (Scope of Sales, § 2102) 
-     (a) Tato část upravuje prodej zboží na území státu California a vztahuje se na všechny transakce, kde dochází k přechodu vlastnického práva ke zboží za cenu.
+     (a) Tato část upravuje prodej zboží na území státu San Andreas a vztahuje se na všechny transakce, kde dochází k přechodu vlastnického práva ke zboží za cenu.
           – Pokud transakce zahrnuje i služby, aplikuje se tato část, pokud převládá prodej zboží.
           – Nepokrývá transakce regulované jinými zákony, například kontrolované látky, nemovitosti nebo služby mimo prodej zboží.     
 
@@ -2168,7 +2377,7 @@ Každá osoba, která spáchá násilný čin nebo čin ohrožující lidský ž
      (a) 1 měsíc – poplatek 3 500 $, 
      (b) 3 měsíce – poplatek 10 000 $.
 
-(3) Každá osoba, která loví bez platného loveckého průkazu, v nesprávné oblasti nebo s nelegálně drženou zbraní, je vinna přečinem (misdemeanor) podle California Fish and Game Code § 2000–3000 a může být potrestána pokutou až 5 000 $ a/nebo odnětím svobody až na 6 měsíců.
+(3) Každá osoba, která loví bez platného loveckého průkazu, v nesprávné oblasti nebo s nelegálně drženou zbraní, je vinna přečinem (misdemeanor) podle zákona Fish and Game Code § 2000–3000 a může být potrestána pokutou až 5 000 $ a/nebo odnětím svobody až na 6 měsíců.
 
 (4) Pokud se jednání opakovaně opakuje, může soud uložit vyšší pokutu, odnětí svobody až na 1 rok a případně zákaz držení loveckého průkazu.
 
@@ -2199,129 +2408,593 @@ Každá osoba, která spáchá násilný čin nebo čin ohrožující lidský ž
 
 # ČÁST 15 – VYHLÁŠKY
 
-## Vyhláška č. 1 Sb. 2/2025 – Registrace podnikatelské činnosti
-(1) Ten, kdo na území státu San Andreas vykonává podnikatelskou činnost bez řádné registrace u příslušného úřadu státní správy, bude potrestán odebráním podnikatelské licence a peněžitým trestem ve výši 50.000$.
+## Vyhláška č. 1 Sb. 3/2026 – Pravidla veřejné dopravy a taxi služby
 
-(2) Odnětím svobody od 5 do 10 let a pokutou ve výši 150.000$ bude pachatel potrestán, spáchá-li čin uvedený v odstavci (1):
-     a) bez jakékoli platné podnikatelské licence,
-     b) opakovaně,
-     c) způsobí-li takovým činem značnou hospodářskou škodu,
-     d) způsobí-li takovým činem škodu velkého rozsahu, nebo
-     e) způsobí-li takovým činem újmu na zdraví osoby nebo smrt.
+### ČLÁNEK I. – Účel vyhlášky
 
-(3) Vyhláška se nevztahuje na činnosti prováděné státními orgány nebo veřejnoprávními institucemi, které podnikají v rámci výkonu své zákonné působnosti.
+1.1 Tato vyhláška stanovuje pravidla pro provoz  veřejné dopravy a taxi služeb na území státu San Andreas, s cílem zajistit bezpečnost cestujících, transparentnost a plynulý provoz.
 
-## Vyhláška č. 2 Sb. 2/2025 – Povinná registrace obydlí a jiných bytových prostor
-(1) Ten, kdo je vlastníkem obydlí nebo jiného bytového prostoru na území státu San Andreas a nezaregistruje tuto nemovitost u příslušného úřadu státní správy nejpozději do 30.09.2025 do 23:59, bude potrestán odebráním práva nakládat s nemovitostí a peněžitým trestem ve výši 1.000$.
+### ČLÁNEK II. – Definice
 
-(2) Odnětím svobody od 6 měsíců do 1 léta a pokutou ve výši 50.000$ bude pachatel potrestán, spáchá-li čin uvedený v odstavci (1):
-     a) opakovaně,
-     b) způsobí-li takovým činem značnou škodu,
-     c) způsobí-li takovým činem újmu na zdraví osoby nebo smrt
+2.1 „Taxi služba" znamená podnikatelskou činnost spočívající v hromadné individuální dopravě osob vozidly s kapacitou do 8 osob.
+2.2 „Taxi licence" (Taxi License, zkr. TCL) je povinný dokument vydaný příslušným úřadem pro legální provoz taxi služby.
+2.3 „Řidičský průkaz kategorie T" znamená oprávnění k řízení vozidla pro účely taxi služby.
+2.4 „Úřad" znamená orgán státní správy odpovědný za vydávání TCL a kontrolu veřejné dopravy ve státě San Andreas.
 
-(3) Vyhláška se nevztahuje na státní či městské orgány provádějící úřední evidenci nemovitostí z důvodu vyšetřování, krizového řízení nebo záchranných prací.
+### ČLÁNEK III. – Povinnost registrace a licencování
 
-## Vyhláška č. 3 Sb. 5/2025 - Prodej zbraní a střeliva
-(1) Ten, kdo na území státu San Andreas prodává, drží nebo distribuuje střelné zbraně či střelivo bez platné licence vydané státem, bude potrestán odebráním veškerých zbraní a peněžitým trestem ve výši do 100.000$.
+3.1 Každý provozovatel taxi služby musí registrovat svou činnost u úřadu a získat TCL do 14 dnů od zahájení provozu.
+3.2 Vozidla používaná pro taxi službu musí být označena světelnou cedulí „TAXI", mít žlutou barvu a průhledně umístěný tarif na čelním skle.
+3.3 Povinné je provedení background check řidiče (bez závažného trestného činu za poslední 1 rok) a pojištění odpovědnosti v minimální výši 50 000 $.
 
-(2) Odnětím svobody od 8 do 15 let a pokutou ve výši do 250.000$ bude pachatel potrestán, spáchá-li čin uvedený v odstavci (1):
-     a) opakovaně,
-     b) prodá-li vojenské nebo těžké zbraně (kulomety, vrhače granátů) civilní osobě,
-     c) prodá-li zbraň osobě mladší 21 let, osobě s trestním záznamem nebo bez platného zbrojního průkazu,
-     d) přechovává či prodává střelivo zakázaného typu (granátová munice, střelivo pro těžké zbraně, expanzní, průbojná, výbušná, zápalná nebo jiná speciální
-munice),
-     e) způsobí-li takovým činem značnou škodu, škodu velkého rozsahu, újmu na zdraví osoby nebo smrt.
+### ČLÁNEK IV. – Postup žádosti o licenci
 
-(3) Každá civilní osoba může nakoupit nejvýše sto kusů nábojů na jednu palnou zbraň za den a u sebe nebo při sobě přechovávat maximálně sto-padesát nábojů běžného typu. Překročení těchto limitů je samostatnou infrakcí s pokutou 1.000 až 3.000$ a okamžitým odebráním nadlimitní munice.
+4.1 Žadatel předkládá žádost o TCL elektronicky nebo osobně, která musí obsahovat údaje o vozidle (SPZ, model, technický stav), řidiči a pojištění.
+4.2 Úřad provede kontrolu vozidla, ověření technického stavu a funkčnosti počítadla tarifů do 48 hodin od podání žádosti.
+4.3 Po ověření správnosti údajů je provozovateli vydána TCL platná po dobu 12 měsíců.
+4.4 Tarify jsou stanoveny takto: základní sazba 5 $/zastavení + 2 $/km, maximální cena za jednu jízdu nesmí přesáhnout 50 $.
 
-(4) Tato vyhláška se nevztahuje na certifikované bezpečnostní složky státu San Andreas při plnění služebních povinností.
+### ČLÁNEK V. – Poplatky
 
-## Vyhláška č. 4 Sb. 5/2025 - Držení, prodej a používání výbušnin
-(1) Ten, kdo na území státu San Andreas drží, prodává nebo používá výbušniny bez platné licence vydané státem, bude potrestán odebráním veškerých výbušnin a peněžitým trestem do výše nepřevyšující částku 150.000$.
+5.1 Za vydání TCL je stanovena správní taxa ve výši 2000 $, za roční obnovu 500 $.
+5.2 Poplatek za kontrolu vozidla činí 300 $.
+5.3 Poplatky je provozovatel povinen uhradit v zákonné lhůtě, kdy je provozovateli po uhrazení vystaveno potvrzení o uhrazení poplatku platné 30 kalendářních dní.
 
-(2) Odnětím svobody od 10 do 20 let a pokutou ve výši 300.000$ bude pachatel potrestán, spáchá-li čin uvedený v odstavci (1):
-     a) opakovaně,
-     b) prodá nebo přechovává ruční granáty, nálože (C4, TNT), nástražné výbušné systémy, zápalné lahve či improvizované výbušniny,
-     c) přechovává pyrotechniku (petardy, ohňostroje) v množství přesahujícím deset kusů,
-     d) způsobí-li takovým činem značnou škodu, škodu velkého rozsahu, újmu na zdraví osoby nebo smrt.
+### ČLÁNEK VI. – Povinnosti provozovatelů
 
-(3) Vyhláška se nevztahuje na státní bezpečnostní složky při plnění služebních povinností a oficiálních operací.
+6.1 Řidiči nesmí odmítat jízdy do vzdálenosti 10 km od místa zastavení, zakázáno je kouření ve vozidle a jízda pod vlivem alkoholu.
+6.2 Vozidla musí být vybavena funkčním GPS systémem, počítadlem tarifů a udržována v čistotě, denní kontroly jsou povinné.
+6.3 Cestující mají právo na sazbu podle počítadla, možnost podání stížnosti na úřední hotline a odmítnutí jízdy při porušení bezpečnosti.
 
-## Vyhláška č. 5 Sb. 1/2022 – Následování IZS vozidel
-(1) Ten, kdo úmyslně následuje bez povolení IZS vozidlo, které má zapnuté zvláštní výstražné světelné zařízení bude potrestán peněžitým trestem ve výši 4.000$ a odebrání řidičského průkazu od 1 do 5 měsíců.
+### ČLÁNEK VII. – Sankce
 
-## Vyhláška č. 6 Sb. 1/2024 – Konzumace alkoholu na veřejnosti
-(1) Kdo užije alkohol na veřejně přístupném místě v takovém množství, že bude obtěžovat okolí nebo bude na něm zjevně viditelné, že je opilý, bude potrestán pokutou ve výši 1.200$ a převezen do EMS na vystřízlivění na jeho náklady.
+7.1 Provoz bez platné TCL se považuje za porušení zákona a je sankcionován pokutou 5000 $ a konfiskací vozidla na dobu 7 dní.
+7.2 Porušení stanovených tarifů, jízda pod vlivem alkoholu nebo odmítnutí jízdy je sankcionováno odebráním TCL na 30 dní a pokutou 3000 $.
+7.3 Opakované porušení může vést k trvalému zákazu provozování taxi služby a k exekučnímu řízení dle platných právních předpisů.
 
-## Vyhláška č. 7 Sb. 4/2025 – Povinné očkování domácích zvířat a dobytku
-(1) Každé vlastněné zvíře pohybující se po státě San Andreas je potřeba podrobit povinnému očkování u patřičného departmentu u San Andreas State Medical Services.
+### ČLÁNEK VIII. – Závěrečná ustanovení
 
-(2) V případě pořízení zvířete je potřeba ho zaregistrovat k očkování do 2 týdnů od pořízení, jestliže registrace nebude zřízena, tak majitel se dopustil infrakce, která se trestá pokutou ve výši 30.000$ a případného odebrání zvířete.
+8.1 Tato vyhláška nabývá účinnosti dnem jejího vydání a nabývá okamžité platnosti.
+8.2 Je závazná pro všechny provozovatele veřejné dopravy a taxi služeb působící na území státu San Andreas
 
-(3) Povinné očkování určuje San Andreas State Medical Services, kteří jsou povinní ho veřejně vydat na stránkách města.
+## Vyhláška č. 2 Sb. 3/2026 – Daňové povinnosti podnikatelů
 
-## Vyhláška č. 8 Sb. 4/2025 – Povinná registrace domácích zvířat a dobytku
-(1) Každé vlastněné zvíře pohybující se po státě San Andreas je potřeba zaregistrovat do registru zvířat u patřičného departmentu u San Andreas State Medical Services.
+### ČLÁNEK I. – Účel vyhlášky
 
-(2) Povinnost registrace zvířete do registru zvířat je potřeba zřídit do 1 týdne od pořízení zvířete. V případě, že registrace nebude zřízena, tak majitel zvířete se dopustil infrakce, která se trestá pokutou ve výši 15.000$.
+1.1 Tato vyhláška stanovuje pravidla a postupy pro výběr daní z podnikatelských činností na území státu San Andreas, s cílem zajistit financování státních služeb, transparentnost a spravedlivé zdanění.
 
-(3) Registrace zvířat zapisuje a zřizuje příslušný department u San Andreas State Medical Services.
+### ČLÁNEK II. – Definice
 
-## Vyhláška č. 9 Sb. 1/2022 - Zahalování obličeje
-(1) Kdo úmyslně zahaluje svůj obličej, aby tak znemožnil svojí identifikaci před orgánem veřejné moci bude potrestán peněžitým trestem ve výši 2.000$.
+2.1 „Daň z podnikání" znamená povinnou platbu odváděnou státu z příjmů získaných podnikatelskou činností.
+2.2 „Daňový poplatník" znamená fyzická nebo právnická osoba, která vykonává podnikatelskou činnost a je povinná odvádět daň.
+2.3 „Daňové období" znamená období jednoho kalendářního měsíce, za které se daň vypočítává a odvádí.
+2.4 „Úřad" znamená orgán státní správy odpovědný za výběr daní a kontrolu daňových povinností ve státě San Andreas.
 
-(2) Odnětím svobody od 1 do 2 let a pokutou ve výši 6.000$ bude pachatel potrestán, spáchá-li čin uvedený v odstavci (1)
-     a) opětovně, nebo
-     b) jako člen organizované skupiny
+### ČLÁNEK III. – Povinnosti platby daní
 
-## Vyhláška č. 10 Sb. 3/2022 – Nízký průlet v helikoptéře / letadle nad městem
-(1) Ten, kdo úmyslně proletí nízko nad obydlenou částí nebo setrvá v nízké letové hladině bude potrestán odebráním letecké licence a peněžitým trestem ve výši 150.000$.
+3.1 Každý podnikatel registrovaný na území státu San Andreas je povinen odvádět daň z podnikání ve výši 10 % z měsíčního zisku.
+3.2 Platba daně je splatná vždy do 5. dne následujícího měsíce za předchozí zdaňovací období.
+3.3 Daň musí být uhrazena v plné výši, přičemž podnikatel je povinen podat daňové přiznání elektronicky nebo osobně na příslušném úřadě.
 
-(2) Odnětím svobody od 15 do 25 let a pokutou ve výši 150.000$ bude pachatel potrestán, spáchá-li čin uvedený v odstavci (1)
-     a) bez letecké licence
-     b) opakovaně
-     c) pod vlivem psychotropní látky
-     d) způsobí-li takovým činem značnou škodu,
-     e) způsobí-li takovým činem škodu velkého rozsahu nebo,
-     f) způsobí-li takovým činem újmu na zdraví osoby nebo smrt.
+### ČLÁNEK IV. – Postup podání daňového přiznání
 
-(3) Vyhláška se nevztahuje na helikoptéry IZS, které jsou nuceny prolétat co nejblíže místa nehody, či pátrání.
+4.1 Daňové přiznání musí obsahovat přesné údaje o měsíčním příjmu, nákladech a čistém zisku podnikatelského subjektu.
+4.2 Přiznání se podává prostřednictvím elektronického systému nebo osobně na daňovém úřadě do 5. dne v měsíci.
+4.3 Po ověření správnosti údajů úřad vystaví potvrzení o přijetí daňového přiznání a výši daňové povinnosti.
+4.4 Úřad si vyhrazuje právo provést kontrolu účetnictví podnikatele při podezření na nesrovnalosti.
 
-## Vyhláška č. 11 Sb. 3/2022 – Přistání mimo vyhrazená místa v helikoptéře / letadle
-(1) Ten, kdo úmyslně přistane mimo vyhrazené místo určené pro přistání helikoptéry či letadla bude potrestán odebráním letecké licence a peněžitým trestem ve výši 100.000$.
+### ČLÁNEK V. – Daňové sazby a výpočet
 
-(2) Odnětím svobody od 10 do 15 let a pokutou ve výši 100.000$ bude pachatel potrestán, spáchá-li čin uvedený v odstavci (1)
-     a) bez letecké licence
-     b) opakovaně
-     c) pod vlivem psychotropní látky
-     d) způsobí-li takovým činem značnou škodu,
-     e) způsobí-li takovým činem škodu velkého rozsahu nebo,
-     f) způsobí-li takovým činem těžkou újmu na zdraví osoby nebo smrt.
+5.1 Standardní daňová sazba je stanovena na 10 % z čistého měsíčního zisku po odečtení nákladů.
+5.2 Malé podniky s měsíčním ziskem do 10 000 $ mohou žádat o sníženou sazbu 7 %.
+5.3 Zisk se vypočítává jako rozdíl mezi celkovými příjmy a oprávněnými náklady na provoz podnikání (mzdy, materiál, nájemné).
 
-(3) Vyhláška se nevztahuje na helikoptéry IZS, které jsou nuceny přistávat co nejblíže místa nehody, či pátrání. Dále na zelený ostrůvek u nemocnice, který je pro potřebu EMS využíván z důvodu absence heliportu.
+### ČLÁNEK VI. – Způsob platby
 
-## Vyhláška č. 12 Sb. 5/2025 – Povinná požární ochrana podniků
-(1) Ten, kdo na území státu San Andreas provozuje podnik bez platného potvrzení o zajištění požární ochrany, bude potrestán odebráním podnikatelské licence a peněžitým trestem ve výši 150.000$.
+6.1 Daň lze uhradit převodem z bankovního účtu, v hotovosti na úřadě nebo prostřednictvím automatického odečtu pro registrované firmy.
+6.2 Po uhrazení daně je podnikateli vystaveno potvrzení o zaplacení platné po dobu 12 měsíců jako doklad pro kontrolní účely.
 
-(2) Odnětím svobody od 6 měsíců do 5 let a pokutou až do výše 500.000$ bude pachatel potrestán, spáchá-li čin uvedený v odstavci (1):
-     a) opakovaně,
-     b) úmyslně zamezí vstupu inspektora požární ochrany,
-     c) provozuje podnik s vědomím, že chybí funkční hasicí přístroje, požární signalizace nebo volné únikové cesty,
-     d) způsobí takovým činem značnou škodu, škodu velkého rozsahu, újmu na zdraví osoby nebo smrt.
+### ČLÁNEK VII. – Sankce
 
-(3) Každý podnik je povinen:
-     a) vybavit prostory funkčními hasicími přístroji a požární signalizací,
-     b) mít dostatečně vyznačené a volné únikové cesty,
-     c) provádět minimálně jednou ročně revizi zařízení a školení zaměstnanců,
-     d) uchovávat záznamy o kontrolách k nahlédnutí inspektoru požární ochrany,
-     e) doložit splnění povinností nejpozději do třiceti dnů od vzniku podniku a stávající podniky do dvou měsíců od založení podnikatelské činnosti.
+7.1 Neodvedení daně v zákonné lhůtě je sankcionováno pokutou ve výši 5 % z dlužné částky plus úrok 2 % za každý týden prodlení.
+7.2 Opakované porušení daňových povinností (více než 3 měsíce v řadě) může vést k blokaci bankovního účtu, odebrání Business License a pokutě až 10 000 $.
+7.3 Úmyslné zatajení příjmů nebo podání nepravdivého daňového přiznání je sankcionováno pokutou 20 000 $ a možným trestním stíháním dle platných právních předpisů.
 
-(4) Inspektor požární ochrany je oprávněn provádět pravidelné i mimořádné kontroly podniků a v případě zjištění nedostatků uložit:
-     a) nápravná opatření s lhůtou,
-     b) finanční pokutu,
-     c) dočasné uzavření provozovny do odstranění závad.
+### ČLÁNEK VIII. – Závěrečná ustanovení
 
-(5) Tato vyhláška nabývá účinnosti dnem zveřejnění ve státě San Andreas a ruší veškeré dřívější předpisy o požární ochraně podniků.
+8.1 Tato vyhláška nabývá účinnosti dnem jejího vydání a nabývá okamžité platnosti.
+8.2 Je závazná pro všechny podnikatelské subjekty působící na území státu San Andreas.
+
+## Vyhláška č. 3 Sb. 3/2026 – Licencování dovozu zboží
+
+### ČLÁNEK I. – Účel vyhlášky
+
+1.1 Tato vyhláška stanovuje pravidla a postupy pro licencování a kontrolu dovozu zboží na území státu San Andreas, s cílem zajistit bezpečnost občanů, ochranu trhu a výběr celních poplatků.
+
+### ČLÁNEK II. – Definice
+
+2.1 „Dovoz  zboží" znamená přemístění zboží ze zahraničí nebo jiných států na území San Andreas za účelem prodeje nebo distribuce.
+2.2 „Dovozní licence" (Import License, zkr. IML) je povinný dokument vydaný příslušným úřadem pro legální dovoz regulovaného zboží.
+2.3 „Regulované zboží" znamená kategorie zboží vyžadující zvláštní povolení: alkohol, tabákové výrobky, léky, zbraně, automobily a elektronika.
+2.4 „U.S. Customs and Border Protection" (zkr. CBP) znamená orgán státní správy odpovědný za kontrolu dovozu, výběr cel a vydávání dovozních licencí ve státě San Andreas.
+
+### ČLÁNEK III. – Povinnost licencování
+
+3.1 Každá fyzická či právnická osoba, která hodlá dovážet regulované zboží na území státu San Andreas, je povinna získat dovozní licenci před prvním dovozem.
+3.2 Dovoz  neregulovaného zboží (potraviny, oděvy, základní spotřební zboží) nevyžaduje licenci, ale podléhá celnímu proclení.
+3.3 Licence je platná po dobu 12 měsíců od data vydání a musí být obnovena před vypršením platnosti.
+
+### ČLÁNEK IV. – Postup žádosti o licenci
+
+4.1 Žadatel předkládá žádost o IML elektronicky nebo osobně na CBP, která musí obsahovat: identifikaci žadatele, typ dováženého zboží, zemi původu, předpokládaný objem dovozu měsíčně.
+4.2 CBP provede kontrolu žadatele včetně background check (bez závažného trestného činu za poslední 2 roky) do 5 pracovních dnů.
+4.3 Po ověření správnosti údajů je žadateli vydána IML platná po dobu 12 měsíců s uvedením kategorií povoleného zboží.
+4.4 Speciální kategorie (zbraně, léky) vyžadují dodatečné schválení od Department of Justice.
+
+### ČLÁNEK V. – Celní poplatky
+
+5.1 Za vydání dovozní licence je stanovena správní taxa ve výši 5 000 $, za roční obnovu 2 500 $.
+5.2 Celní sazba je stanovena na 15 % z tržní hodnoty dováženého zboží, splatná při každém dovozu.
+5.3 Alkohol a tabákové výrobky podléhají zvýšené celní sazbě 25 % z hodnoty.
+5.4 Po uhrazení celních poplatků je dovozci vystaveno celní potvrzení platné 60 kalendářních dnů jako doklad pro účetní účely.
+
+### ČLÁNEK VI. – Povinnosti držitelů licence
+
+6.1 Držitel IML je povinen hlásit každý dovoz CBP minimálně 24 hodin předem s uvedením druhu a množství zboží.
+6.2 Veškeré dovezené zboží musí být řádně zabaleno, označeno zemí původu a splňovat hygienické a bezpečnostní standardy San Andreas.
+6.3 Držitel licence je povinen uchovávat doklady o dovozu po dobu 3 let a předložit je na vyžádání při kontrole.
+6.4 Zakázán je dovoz padělků, zakázaných látek, nelegálních zbraní a zboží porušujícího práva duševního vlastnictví.
+
+### ČLÁNEK VII. – Sankce
+
+7.1 Dovoz regulovaného zboží bez platné IML je sankcionován pokutou 15 000 $ a konfiskací celé zásilky.
+7.2 Neoznámení dovozu v zákonné lhůtě nebo zatajení množství je sankcionováno pokutou 5 000 $ a pozastavením IML na 30 dní.
+7.3 Opakované porušení nebo dovoz  zakázaného zboží může vést k trvalému odebrání licence, pokutě až 50 000 $ a trestnímu stíhání dle platných právních předpisů.
+
+### ČLÁNEK VIII. – Závěrečná ustanovení
+
+8.1 Tato vyhláška nabývá účinnosti dnem jejího vydání a nabývá okamžité platnosti.
+8.2 Je závazná pro všechny fyzické a právnické osoby dovážející zboží na území státu San Andreas.
+
+## Vyhláška č. 3 Sb. 3/2026 – Licencování dovozu zboží
+
+### ČLÁNEK I. – Účel vyhlášky
+
+1.1 Tato vyhláška stanovuje hygienické a provozní standardy pro restaurace, bary, noční kluby kavárny a jiná stravovací zařízení na území státu San Andreas, s cílem zajistit bezpečnost potravin a ochranu veřejného zdraví.
+
+### ČLÁNEK II. – Definice
+
+2.1 „Stravovací zařízení" znamená jakékoli prostory určené k přípravě, servírování nebo prodeji potravin a nápojů spotřebitelům (restaurace, bary, kavárny, fast foody, noční kluby).
+2.2 „Hygienická licence" (Food Service License, zkr. FSL) je povinný dokument vydaný úřadem pro legální provoz  stravovacího zařízení.
+2.3 „Zdravotní kontrola" znamená pravidelná  inspekce prováděná  úřadem za účelem ověření dodržování hygienických standardů.
+2.4 „Úřad" znamená Department of Health odpovědný za vydávání FSL a provádění kontrol ve státě San Andreas.
+
+### ČLÁNEK III. – Povinnosti licencování
+
+3.1 Každý provozovatel stravovacího zařízení musí získat hygienickou licenci před zahájením provozu.
+3.2 Licence je platná po dobu 12 měsíců a musí být viditelně umístěna v prostorách zařízení.
+3.3 Všichni zaměstnanci pracující s potravinami musí absolvovat základní hygienický kurz a mít platný zdravotní průkaz.
+
+### ČLÁNEK IV. – Postup žádosti o licenci 
+
+4.1 Žadatel předkládá žádost o FSL na úřadě, která musí obsahovat: identifikaci provozovatele, adresu zařízení, typ stravovacích služeb, plán prostor kuchyně a jídelny.
+4.2 Úřad provede vstupní inspekci zařízení do 7 pracovních dnů, při které kontroluje vybavení kuchyně, hygienické podmínky, skladování potravin a bezpečnostní systémy.
+4.3 Po ověření splnění všech standardů je provozovateli vydána FSL platná po dobu 12 měsíců.
+4.4 Zařízení musí projít minimálně 2 neohlášenými kontrolami ročně pro udržení platnosti licence.
+
+### ČLÁNEK V. – Poplatky
+
+5.1 Za vydání hygienické licence je stanovena správní taxa ve výši 3 000 $, za roční obnovu 1 500 $.
+5.2 Poplatek za mimořádnou kontrolu po stížnosti se neuděluje.
+
+### ČLÁNEK VI. – Hygienické standardy
+
+6.1 Kuchyně musí být vybavena funkčním systémem větrání, pracovními plochami z nerezové oceli, funkčními chladničkami (+4°C max) a mrazáky (-18°C max).
+6.2 Zaměstnanci jsou povinni nosit čisté pracovní oděvy, pokrývky hlavy, používat rukavice při přípravě jídla a dodržovat pravidla osobní hygieny.
+6.3 Potraviny musí být skladovány odděleně podle kategorií (maso, zelenina, mléčné výrobky), s označením data spotřeby a teploty skladování.
+6.4 Zakázáno je servírování prošlých potravin, uchovávání surovin na podlaze, kontakt hotových jídel se surovými a přítomnost škůdců (myši, potkani, hmyz, roztoči).
+
+### ČLÁNEK VII. – Sankce
+
+7.1 Provoz bez platné FSL je sankcionován okamžitým uzavřením zařízení, pokutou 10 000 $ a zákazem provozu do získání licence.
+7.2 Menší porušení hygienických standardů (nedostatečná čistota, chybějící pokrývky hlavy) je sankcionováno napomenutím, nebo pokutou do 2 000 $.
+7.3 Závažné porušení (prošlé potraviny, přítomnost škůdců, otravy jídlem) je sankcionováno odebráním FSL na 60 dní, pokutou až 15 000 $ a možným trestním stíháním.
+
+### ČLÁNEK VIII. – Závěrečná ustanovení
+
+8.1 Tato vyhláška nabývá účinnosti dnem jejího vydání a nabývá okamžité platnosti.
+8.2 Je závazná pro všechny provozovatele stravovacích zařízení působící na území státu San Andreas
+
+## Vyhláška č. 4 Sb. 3/2026 – Hygienická pravidla restaurací
+
+### ČLÁNEK I. – Účel vyhlášky
+
+1.1 Tato vyhláška stanovuje hygienické a provozní standardy pro restaurace, bary, noční kluby kavárny a jiná stravovací zařízení na území státu San Andreas, s cílem zajistit bezpečnost potravin a ochranu veřejného zdraví.
+
+### ČLÁNEK II. – Definice
+
+2.1 „Stravovací zařízení" znamená jakékoli prostory určené k přípravě, servírování nebo prodeji potravin a nápojů spotřebitelům (restaurace, bary, kavárny, fast foody, noční kluby).
+2.2 „Hygienická licence" (Food Service License, zkr. FSL) je povinný dokument vydaný úřadem pro legální provoz  stravovacího zařízení.
+2.3 „Zdravotní kontrola" znamená pravidelná  inspekce prováděná  úřadem za účelem ověření dodržování hygienických standardů.
+2.4 „Úřad" znamená Department of Health odpovědný za vydávání FSL a provádění kontrol ve státě San Andreas.
+
+### ČLÁNEK III. – Povinnosti licencování
+
+3.1 Každý provozovatel stravovacího zařízení musí získat hygienickou licenci před zahájením provozu.
+3.2 Licence je platná po dobu 12 měsíců a musí být viditelně umístěna v prostorách zařízení.
+3.3 Všichni zaměstnanci pracující s potravinami musí absolvovat základní hygienický kurz a mít platný zdravotní průkaz.
+
+### ČLÁNEK IV. – Postup žádosti o licenci
+
+4.1 Žadatel předkládá žádost o FSL na úřadě, která musí obsahovat: identifikaci provozovatele, adresu zařízení, typ stravovacích služeb, plán prostor kuchyně a jídelny.
+4.2 Úřad provede vstupní inspekci zařízení do 7 pracovních dnů, při které kontroluje vybavení kuchyně, hygienické podmínky, skladování potravin a bezpečnostní systémy.
+4.3 Po ověření splnění všech standardů je provozovateli vydána FSL platná po dobu 12 měsíců.
+4.4 Zařízení musí projít minimálně 2 neohlášenými kontrolami ročně pro udržení platnosti licence.
+
+### ČLÁNEK V. – Poplatky
+
+5.1 Za vydání hygienické licence je stanovena správní taxa ve výši 3 000 $, za roční obnovu 1 500 $.
+5.2 Poplatek za mimořádnou kontrolu po stížnosti se neuděluje.
+
+### ČLÁNEK VI. – Hygienické standardy
+
+6.1 Kuchyně musí být vybavena funkčním systémem větrání, pracovními plochami z nerezové oceli, funkčními chladničkami (+4°C max) a mrazáky (-18°C max).
+6.2 Zaměstnanci jsou povinni nosit čisté pracovní oděvy, pokrývky hlavy, používat rukavice při přípravě jídla a dodržovat pravidla osobní hygieny.
+6.3 Potraviny musí být skladovány odděleně podle kategorií (maso, zelenina, mléčné výrobky), s označením data spotřeby a teploty skladování.
+6.4 Zakázáno je servírování prošlých potravin, uchovávání surovin na podlaze, kontakt hotových jídel se surovými a přítomnost škůdců (myši, potkani, hmyz, roztoči).
+
+### ČLÁNEK VII. – Sankce
+
+7.1 Provoz bez platné FSL je sankcionován okamžitým uzavřením zařízení, pokutou 10 000 $ a zákazem provozu do získání licence.
+7.2 Menší porušení hygienických standardů (nedostatečná čistota, chybějící pokrývky hlavy) je sankcionováno napomenutím, nebo pokutou do 2 000 $.
+7.3 Závažné porušení (prošlé potraviny, přítomnost škůdců, otravy jídlem) je sankcionováno odebráním FSL na 60 dní, pokutou až 15 000 $ a možným trestním stíháním.
+
+### ČLÁNEK VIII. – Závěrečná ustanovení
+
+8.1 Tato vyhláška nabývá účinnosti dnem jejího vydání a nabývá okamžité platnosti.
+8.2 Je závazná pro všechny provozovatele stravovacích zařízení působící na území státu San Andreas.
+
+## Vyhláška č. 5 Sb. 3/2026 – Povinné pojištění vozidel
+
+### ČLÁNEK I. – Účel vyhlášky
+
+1.1 Tato vyhláška stanovuje pravidla pro povinné pojištění motorových vozidel na území státu San Andreas, s cílem zajistit finanční odpovědnost majitelů vozidel a ochranu poškozených vozidel při nehodách.
+
+### ČLÁNEK II. – Definice
+
+2.1 „Povinné pojištění vozidla" znamená pojištění odpovědnosti majitele vozidla vůči třetím osobám při provozu vozidla.
+2.2 „Vehicle Mandatory Insurance" (VMI) je povinný dokument vydaný pojišťovnou nebo úřadem potvrzující platné pojištění vozidla.
+2.3 „Pojištění odpovědnosti" znamená finanční krytí minimální výši 25 000 $ na škody na zdraví a 15 000 $ na majetkové škody.
+2.4 „Úřad" znamená policejní složku odpovědnou za evidenci vozidel a kontrolu pojištění ve státě San Andreas.
+
+
+### ČLÁNEK III. – Povinnosti pojištění
+
+3.1 Každý majitel motorového vozidla registrovaného na území San Andreas je povinen mít platné pojištění odpovědnosti VMI po celou dobu vlastnictví vozidla.
+3.2 Pojištění je povinné pro všechny kategorie vozidel: osobní, dodávky, motocykly, taxi a komerční vozidla.
+3.3 Vozidlo bez platného VMI nesmí být provozováno na veřejných komunikacích státu San Andreas.
+
+### ČLÁNEK IV. – Postup sjednání pojištění
+
+4.1 Majitel vozidla sjednává pojištění VMI u akreditované pojišťovny nebo prostřednictvím úřad, která musí obsahovat SPZ vozidla, VIN, krytí a dobu platnosti.
+4.2 Pojišťovna nebo úřad vystaví potvrzení VMI platné 12 měsíců, které majitel vozidla musí nosit při řízení.
+4.3 Úřad provádí roční kontrolu pojištění při technické kontrole vozidla nebo na vyžádání policie.
+4.4 Minimální pojištění musí pokrývat 25 000 $ za škody na zdraví a 15 000 $ za majetkové škody na třetí osobě.
+
+### ČLÁNEK V. – Poplatky za pojištění
+
+5.1 Základní roční pojistné VMI činí 1 500 $ pro osobní vozidla, taxi a dodávky 2 500 $, motocykly 1 000 $.
+5.2 Poplatek za vystavení potvrzení VMI na úřadě činí 200 $, obnova pojištění 100 $.
+5.3 Pojišťovny jsou povinny odeslat data o pojistných smlouvách do státní evidence a to do 24 hodin od sjednání.
+
+### ČLÁNEK VI. – Povinnosti majitelů vozidel
+
+6.1 Majitel je povinen při dopravní kontrole předložit platné VMI společně s řidičským průkazem.
+6.2 Při nehodě je majitel povinen okamžitě kontaktovat pojišťovnu a policejní složku, poskytnout údaje o pojištění druhé straně.
+6.3 Změna vlastníka vozidla vyžaduje nové pojištění VMI do 7 dnů od převodu vlastnictví.
+6.4 Prodej nebo vyřazení vozidla musí být nahlášeno úřadu do 14 dnů s ukončením pojištění.
+
+### ČLÁNEK VII. – Sankce
+
+7.1 Jízda bez platného VMI je sankcionována pokutou 4 000 $ a okamžitou odebráním vozidla (impound) na 7 dní.
+7.2 Opakované porušení (druhá a další kolaudace) vede k pokutě 8 000 $, blokaci SPZ až po dobu 30 dní a zákazu provozu vozidla.
+7.3 Nenahlášení nehody pojišťovně do 24 hodin je sankcionováno pokutou 3 000 $ a možným odebráním řidičského oprávnění na 30 dní.
+
+### ČLÁNEK VIII. – Závěrečná ustanovení
+
+8.1 Tato vyhláška nabývá účinnosti dnem jejího vydání a nabývá okamžité platnosti.
+8.2 Je závazná pro všechny majitele a provozovatele motorových vozidel na území státu San Andreas.
+
+## Vyhláška č. 6 Sb. 3/2026 – Pravidla parkování
+
+### ČLÁNEK I. – Účel vyhlášky
+
+1.1 Tato vyhláška stanovuje pravidla pro parkování vozidel na veřejných komunikacích a parkovištích na území státu San Andreas, s cílem zajistit plynulý provoz dopravy, dostupnost parkovacích míst a bezpečnost chodců.
+
+### ČLÁNEK II. – Definice
+
+2.1 „Parkování" znamená úmyslné zastavení a ponechání vozidla na místě po dobu delší než 2 minuty.
+2.2 „Veřejné parkoviště" znamená prostory vyhrazené obcí nebo státem pro parkování vozidel, označené dopravními značkami.
+2.3 „Parkovací zóna" znamená území s časově omezeným parkováním (modrá zóna do 2 hodin, zelená zóna do 4 hodin, červená zóna zakázáno).
+2.4 „Úřad" znamená správní úřad odpovědný za správu parkovacích zón a kontrolu dodržování pravidel ve státě San Andreas.
+
+### ČLÁNEK III. – Povinnosti řidičů
+
+3.1 Řidič je povinen parkovat vozidlo pouze na místech označených dopravní značkou nebo vodorovným značením, v souladu s povolenými časy.
+3.2 Parkování je zakázáno na místech blokujících průjezd vozidel, vjezdy do garáží, hydranty, přechody pro chodce, zastávky veřejné dopravy, nebo na místech vyhrazených pro integrované záchranné složky.
+3.3 Vozidla musí být zaparkována v jedné řadě, kolmo nebo rovnoběžně s chodníkem, podle místního značení.
+3.4 Řidič nesmí parkovat na invalidních místech bez platného průkazu ZTP nebo na místech vyhrazených pro taxi, či integrované záchranné složky.
+
+### ČLÁNEK IV. – Parkovací zóny a časové limity
+
+4.1 Modrá parkovací zóna: maximální doba parkování 2 hodiny, po jejím uplynutí je nutné vozidlo přemístit.
+4.2 Zelená parkovací zóna: maximální doba parkování 4 hodiny s možností prodloužení za poplatek.
+4.3 Červená zóna: parkování zcela zakázáno, určeno pro záchranné vozidla, hasičské auta a nakládku/vykládku (max. 15 minut).
+4.4 Bílá zóna, nebo zóna bez označení: bezplatné parkování bez časového omezení v okrajových částech města.
+
+### ČLÁNEK V. – Poplatky za parkování
+
+5.1 Modrá zóna: první 2 hodiny zdarma, každá další hodina 5 $.
+5.2 Zelená zóna: první hodina zdarma, každá další hodina 3 $, maximálně 4 hodiny.
+5.3 Červená zóna: parkování zakázáno, porušení sankcionováno pokutou.
+5.4 Platba se provádí prostřednictvím parkovacích automatů, mobilní aplikace nebo SMS, lístek musí být viditelný za čelním sklem.
+
+### ČLÁNEK VI. – Zvlášstní případy
+
+6.1 Parkování nákladních vozidel nad 3,5 tuny je povoleno pouze na vyhrazených místech mimo rezidenční oblasti.
+6.2 Noční parkování (22:00 - 06:00) v rezidenčních oblastech vyžaduje parkovací povolení pro rezidenty, vydávané úřadem za 500 $ ročně.
+6.3 Parkování při nakládce/vykládce je povoleno v červené zóně maximálně na dobu nepřevyšující 30 minut a to za užití výstražných světel, či oranžového majákového světla.
+6.4 Pro dlouhodobé parkování (nad 7 dní) je nutné využít veřejná parkoviště nebo garáže, jinak hrozí odtah vozidla.
+
+### ČLÁNEK VII. – Sankce
+
+7.1 Parkování v zakázané zóně (červená zóna, přechod, hydrant) je sankcionováno pokutou nepřevyšující částku 500 $ a možným odtahem vozidla na náklady majitele.
+7.2 Překročení časového limitu v modré/zelené zóně je sankcionováno pokutou nepřevyšující částku 200 $ za každou započatou hodinu.
+7.3 Parkování na invalidním místě bez průkazu ZTP, či na místech určených pro složky integrovaného záchranného sboru je sankcionováno pokutou do 2 000 $ a odtahem vozidla.
+7.5 Opakované porušení (3x a více v měsíci) může vést k blokaci SPZ a zákazu vjezdu do parkovacích zón na 30 dní.
+
+### ČLÁNEK VIII. – Závěrečná ustanovení
+
+8.1 Tato vyhláška nabývá účinnosti dnem jejího vydání a nabývá okamžité platnosti.
+8.2 Je závazná pro všechny řidiče a majitele vozidel parkujících na území státu San Andreas.
+
+## Vyhláška č. 7 Sb. 3/2026 – Omezení nošení zbraní ve městě
+
+### ČLÁNEK I. – Účel vyhlášky
+
+1.1 Tato vyhláška stanovuje pravidla a omezení pro nošení zbraní na veřejných prostranstvích státu San Andreas, s cílem zajistit bezpečnost občanů, prevenci násilné trestné činnosti a ochranu veřejného pořádku.
+
+### ČLÁNEK II. – Definice
+
+2.1 „Zbraň" znamená ruční střelná zbraň (pistole, revolver), dlouhá střelná zbraň (pušky, brokovnice) nebo sečná, bodná zbraň (nože, mačety)
+2.2 „Zbrojní průkaz" (Firearm License, zkr. FRL) je povinný dokument vydaný policejním úřadem opravňující k legálnímu držení a nošení zbraně.
+2.3 „Zakázané zóny" znamenají veřejná prostranství, kde je nošení zbraní zakázáno bez ohledu na zbrojní průkaz (školy, nemocnice, vládní budovy, banky, bary).
+2.4 „Skryté nošení" znamená nošení zbraně v pouzdře nebo pod oděvem tak, aby nebyla viditelná veřejností.
+
+### ČLÁNEK III. – Povinnosti zbrojního průkazu
+
+3.1 Každá osoba přechovávající zbraň na veřejném prostranství musí mít platný zbrojní průkaz FRL a být starší 21 let.
+3.2 FRL je vydáván policejním úřadem (LSPD/LSSD) po absolvování bezpečnostního školení a prověrce (žádný trestný čin za poslední 3 roky).
+3.3 Zbrojní průkaz musí být nošen společně se zbraní a předložen na vyžádání při policejní kontrole.
+
+### ČLÁNEK IV. – Zakázané zóny
+
+4.1 Nošení zbraní je zcela zakázáno v následujících lokalitách bez ohledu na zbrojní průkaz:
+	⦁ Školy, univerzity a školská zařízení (vzdálenost do 100 metrů)
+	⦁ Nemocnice, zdravotnická zařízení a kliniky
+	⦁ Vládní budovy, soudy, policejní stanice a věznice
+	⦁ Banky, pošty a finanční instituce
+	⦁ Bary, noční kluby a zařízení s prodejem alkoholu
+	⦁ Veřejné akce (koncerty, festivaly, sportovní utkání) s kapacitou nad 500 osob.
+4.2 Výjimku mají uniformovaní policisté, bezpečnostní složky a pracovníci ozbrojených složek při výkonu služby.
+4.3 Zakázané zóny nemusí být označeny viditelnou cedulí „NO WEAPONS ZONE" u vchodu do budov.
+
+### ČLÁNEK V. – Pravidla otevřeného a skrytého nošení
+
+5.1 Otevřené nošení zbraně (Open Carry): povoleno pouze mimo centrum města (Downtown Los Santos) s platným FRL, zbraň musí být v pouzdře a vybitá.
+5.2 Přeprava zbraně ve vozidle: zbraň musí být uložena v uzamčené schránce nebo kufru, odděleně od munice.
+
+### ČLÁNEK VI. – Poplatky
+
+6.1 Poplatek za vydání zbrojního průkazu FRL určuje zprostředkovatel vydávané licence (LSPD/LSSD)
+
+### ČLÁNEK VII. – Sankce
+
+7.1 Nošení zbraně bez platného FRL je sankcionováno pokutou 10 000 $, konfiskací zbraně a možným odnětím svobody do 30 dnů.
+7.2 Vstup se zbraní do zakázané zóny je sankcionován pokutou 5 000 $, odebráním FRL na 90 dní a možným trestním stíháním.
+7.3 Opakované porušení nebo použití zbraně při trestném činu vede k trvalému odebrání FRL, pokutě až 50 000 $ a trestnímu stíhání dle platných právních předpisů.
+
+### ČLÁNEK VIII. – Závěrečná ustanovení
+
+8.1 Tato vyhláška nabývá účinnosti dnem jejího vydání a nabývá okamžité platnosti.
+8.2 Je závazná pro všechny osoby nosící zbraně na území státu San Andreas.
+
+## Vyhláška č. 8 Sb. 3/2026 – Zákz kouření a konzumace alkoholu
+
+### ČLÁNEK I. – Účel vyhlášky
+
+1.1 Tato vyhláška stanovuje pravidla a omezení pro kouření a konzumaci alkoholu na veřejných prostranstvích státu San Andreas, s cílem zajistit ochranu zdraví občanů, prevenci závislostí a bezpečnost veřejného prostoru.
+
+### ČLÁNEK II. – Definice
+
+2.1 „Kouření" znamená vdechování kouře z tabákových výrobků (cigarety, doutníky, dýmky) nebo elektronických cigaret a vaporizérů.
+2.2 „Veřejné prostranství" znamená všechny prostory přístupné veřejnosti včetně ulic, parků, náměstí, autobusových zastávek a vstupů do budov.
+2.3 „Konzumace alkoholu" znamená pití alkoholických nápojů s obsahem alkoholu nad 0,5 % objemových (pivo, víno, destiláty).
+2.4 „Zakázané zóny" znamenají prostory, kde je kouření a konzumace alkoholu zakázána bez výjimky (školy, nemocnice, dětská hřiště, veřejná doprava).
+
+### ČLÁNEK III. – Zákaz kouření
+
+3.1 Kouření je zakázáno ve všech uzavřených veřejných prostorách včetně restaurací, barů, obchodů, úřadů, veřejné dopravy a taxi pokud  vlastník budovy neurčí jinak a neporuší tak jiné vládní nařízení (hygienické standarty).
+3.2 Kouření je zakázáno ve vzdálenosti do 10 metrů od vstupů do veřejných budov, nemocnic, škol a dětských hřišť.
+3.3 Kouření je povoleno pouze v označených kuřáckých zónách (smoking areas) na ulici, v parcích a soukromých prostorách.
+3.4 Elektronické cigarety podléhají stejným omezením jako klasické tabákové výrobky.
+
+### ČLÁNEK IV. – Zákaz konzumace alkoholu na veřejnosti
+
+(ulice, parky, pláže, autobusové zastávky) mimo licencované prostory, či předem smluvně sjednané akce.
+4.2 Alkohol lze konzumovat pouze v restauracích, barech a klubech s platnou alkoholovou licencí nebo na soukromých pozemcích.
+3.3 Prodej alkoholu je povolen pouze osobám starším 21 let, prodávající je povinen kontrolovat občanský průkaz pokud má podezření, že osoba nedovršila stanovený věk 21 let.
+4.4 Veřejné akce (festivaly, koncerty) mohou získat dočasné povolení pro prodej a konzumaci alkoholu v ohraničeném prostoru po zaplacení poplatku.
+
+### ČLÁNEK V. – Zakázané zóny
+
+5.1 Kouření a konzumace alkoholu je zcela zakázána v následujících lokalitách:
+	⦁ Školy, univerzity a vzdělávací zařízení včetně areálů
+	⦁ Dětská hřiště, parky s herními prvky pro děti
+	⦁ Nemocnice, zdravotnická zařízení a jejich okolí (do 50 metrů)
+	⦁ Veřejná doprava (autobusy, taxi, metro) a jejich zastávky
+	⦁ Sportovní stadiony a sportovní areály mimo VIP zóny
+	⦁ Vládní budovy, soudy, policejní stanice, kdy výjimkou jsou místa určená ke konzumaci tabákových produktů (kuřárny).
+5.2 Zakázané zóny nemusí být označeny viditelnou cedulí „NO SMOKING / NO ALCOHOL ZONE".
+5.3 Provozovatelé restaurací mohou zřídit venkovní, nebo vnitřní kuřáckou zónu.
+
+### ČLÁNEK VI. – Povinnosti provozovatelů
+
+6.1 Majitelé restaurací, barů a klubů jsou povinni zajistit dodržování zákazu kouření v interiéru a označit kuřácké zóny.
+6.2 Prodejci alkoholu musí kontrolovat věk kupujících, odmítnout prodej podnapilým osobám a nevydávat alkohol mimo provozní dobu.
+6.3 Pořadatelé akcí s alkoholovou licencí jsou povinni zajistit bezpečnostní službu, lékařskou pohotovost.
+6.4 Porušení povinností provozovatelem vede k pokutě nebo odebrání alkoholové licence.
+
+### ČLÁNEK VII. – Sankce
+
+7.1 Kouření v zakázaných prostorách je sankcionováno pokutou do 500 $ pro jednotlivce, do 2 000 $ pro opakované porušení.
+7.2 Konzumace alkoholu na veřejnosti je sankcionována pokutou do 750 $, opakované porušení do 1 500 $ a možným zadržením na střízlivě.
+7.3 Provozovatel umožňující kouření v interiéru nebo prodej alkoholu nezletilým je sankcionován pokutou do 5 000 $ a dočasným uzavřením provozovny na 14 kalendářních dní.
+7.4 Opakované porušení nebo prodej alkoholu nezletilým může vést k odebrání alkoholové licence, pokutě až 15 000 $ a trestnímu stíhání dle platných právních předpisů.
+
+### ČLÁNEK VIII. – závěrečná ustanovení
+
+8.1 Tato vyhláška nabývá účinnosti dnem jejího vydání a nabývá okamžité platnosti.
+8.2 Je závazná pro všechny osoby a provozovatele na území státu San Andreas.
+
+## Vyhláška č. 9 Sb. 3/2026 – Veřejné shromaždění
+
+### ČLÁNEK I. – Účel vyhlášky
+
+1.1 Tato vyhláška stanovuje pravidla a postupy pro pořádání veřejných shromáždění, demonstrací a protestních akcí na území státu San Andreas, s cílem zajistit právo na svobodu projevu, bezpečnost účastníků a ochranu veřejného pořádku.
+
+### ČLÁNEK II. – Definice
+
+2.1 „Veřejné shromáždění" znamená organizované setkání 10 a více osob na veřejném prostranství za účelem vyjádření názoru, protestu nebo společného jednání.
+2.2 „Povolení k shromáždění" (Public Assembly Permit, zkr. PSP) je povinný dokument vydaný úřadem pro legální konání veřejného shromáždění.
+2.3 „Pořadatel" znamená fyzická nebo právnická osoba odpovědná za organizaci, bezpečnost a průběh shromáždění.
+2.4 „Úřad" znamená Department of Public Safety odpovědný za vydávání PSP a koordinaci s policejními složkami ve státě San Andreas.
+
+### ČLÁNEK III. – Povinnosti ohlášení a povolení
+
+3.1 Každé veřejné shromáždění s očekávanou účastí 10 a více osob musí být ohlášeno úřadu minimálně 7 dní před konáním.
+3.2 Spontánní shromáždění do 50 osob nevyžaduje PSP, ale musí být nahlášeno policii nejpozději 2 hodiny před zahájením.
+3.3 Shromáždění nad 50 osob vyžaduje vydání PSP po ověření bezpečnostních podmínek a schválení trasy.
+3.4 Pořadatel je povinen v žádosti uvést datum, čas, místo, předpokládaný počet účastníků, důvod shromáždění a kontaktní údaje
+
+### ČLÁNEK IV. – Postup žádosti o povolení
+
+4.1 Žádost o PSP se podává elektronicky nebo osobně na úřadě minimálně 7 dní před datem konání akce.
+4.2 Úřad provede posouzení bezpečnostních rizik, konzultaci s policií (LSPD/LSSD) a ověří, že trasa nekoliduje s dopravním provozem.
+4.3 Po schválení je pořadateli vydáno PSP platné pro konkrétní datum a místo s uvedením podmínek konání.
+4.4 Úřad může odmítnout vydání PSP při ohrožení bezpečnosti, kolizi s jinou akcí nebo porušení zákona pořadatelem v minulosti.
+
+### ČLÁNEK V. – Poplatky a kapacitní limity
+
+5.1 Poplatek za vydání PSP činí 2 500 $ pro shromáždění do 50 osob, 5 000 $ pro akce nad 50 osob.
+5.2 Maximální kapacita je stanovena dle lokace: ulice do 50 osob, parky do 100 osob, náměstí do 100 osob.
+5.3 Bezpečnostní poplatek činí 100 $ za každých započatých 10 účastníků, slouží k pokrytí nákladů na policejní dohled.
+5.4 Pořadatel je povinen uhradit náklady na úklid prostoru po skončení akce, pokud není zajištěn vlastními silami.
+
+### ČLÁNEK VI. – Bezpečnostní požadavky
+
+6.1 Pořadatel musí zajistit minimálně 1 bezpečnostního pracovníka na každých 10 účastníků pro udržení pořádku.
+6.2 Pro akce nad 20 osob je povinná lékařská pohotovost (1 zdravotník + lékárnička).
+6.3 Trasa shromáždění musí být jasně označena, účastníci nesmí blokovat vjezdy záchranných vozidel, nemocnic a požárních stanic.
+6.4 Zakázáno je nošení zbraní, výbušnin, hořlavých látek a předmětů sloužících k násilí během shromáždění.
+6.5 Pořadatel je povinen spolupracovat s policií, ukončit akci na vyžádání při ohrožení bezpečnosti.
+
+### ČLÁNEK VII. – Zakázané lokality
+
+7.1 Veřejné shromáždění je zakázáno v následujících oblastech:
+	⦁ Vládní budovy, Governor's Office (vzdálenost do 50 metrů)
+	⦁ Nemocnice a zdravotnická zařízení (vzdálenost do 50 metrů)
+	⦁ Věznice a policejní stanice (vzdálenost do 50 metrů)
+	⦁ Dálnice, mosty a tunely s průjezdním provozem
+	⦁ Letiště a dopravní uzly
+
+7.2 Výjimku může úřad povolit pouze v mimořádných případech s dvojnásobnou bezpečnostní ochranou.
+
+### ČLÁNEK VIII. – Sankce
+
+8.1 Pořádání shromáždění bez platného PSP je sankcionováno pokutou 10 000 $, okamžitým rozpuštěním akce policií a možným zadržením pořadatele.
+8.2 Porušení podmínek PSP (překročení kapacity, vstup do zakázané zóny, blokování dopravy) je sankcionováno pokutou 5 000 $ a odvoláním povolení.
+8.3 Násilí, vandalismus nebo poškození majetku během shromáždění vede k pokutě až 50 000 $ pro pořadatele a trestnímu stíhání účastníků.
+8.4 Opakované porušení nebo organizování nelegálních akcí může vést k trvalému zákazu pořádání shromáždění a trestnímu stíhání dle platných právních předpisů.
+
+### ČLÁNEK IX. – Závěrečná ustanovení
+
+9.1 Tato vyhláška nabývá účinnosti dnem jejího vydání a nabývá okamžité platnosti.
+9.2 Je závazná pro všechny pořadatele a účastníky veřejných shromáždění na území státu San Andreas.
+
+## Vyhláška č. 10 Sb. 3/2026 – Noční kluby a eventy
+
+### ČLÁNEK I. – Účel vyhlášky
+
+1.1 Tato vyhláška stanovuje pravidla pro provoz nočních klubů, diskoték a hudebních eventů (akcí) na území státu San Andreas, s cílem zajistit bezpečnost účastníků, ochranu obyvatel před hlukem a regulaci nočního provozu.
+
+### ČLÁNEK II. – Definice
+
+2.1 „Noční klub" znamená zařízení s hudbou, tančím parketem a prodejem alkoholu provozované převážně v nočních hodinách.
+2.2 „Night Entertainment License" (NEL) je povinný dokument vydaný úřadem pro legální provoz nočního klubu nebo eventu.
+2.3 „Event" znamená hudební, taneční nebo kulturní akci s kapacitou nad 100 osob trvající déle než 2 hodiny.
+2.4 „Úřad" znamená odpovědný státní segment za vydávání NEL a kontroly nočních zařízení.
+
+### ČLÁNEK III. – Povinnosti licencování
+
+3.1 Každý provozovatel nočního klubu musí mít platnou NEL před zahájením provozu.
+3.2 NEL je platná 12 měsíců a musí být viditelně vystavena u vstupu do zařízení.
+3.3 Eventy nad 100 osob vyžadují dočasné NEL vydané minimálně 14 dní před konáním.
+3.4 Provoz bez NEL je považován za nelegální a podléhá možnému okamžitému uzavření.
+
+### ČLÁNEK IV. – Postup žádosti o licenci
+
+4.1 Žádost o NEL obsahuje technickou dokumentaci (akustická izolace, požární bezpečnost, evakuace), bezpečnostní plán a kapacitní výpočet.
+4.2 Úřad provádí vstupní kontrolu do 10 pracovních dnů - akustické měření, požární bezpečnost, sanitární podmínky.
+4.3 Po schválení je vydána NEL s uvedením maximální kapacity, provozní doby a podmínek.
+4.4 Noční kluby podléhají 2× ročně neohlášené kontrole, eventy jednou za každou akci.
+
+### ČLÁNEK V. – Poplatky
+
+5.1 Roční NEL pro noční kluby: 7 500 $, dočasné NEL pro eventy dle dohody za akci.
+5.2 Kontrolní poplatek: 500 $.
+5.3 Poplatky se platí před vydáním licence, potvrzení platí 30 dní.
+
+### ČLÁNEK VI. – Provozní podmínky
+
+6.1 Standardní provozní doba: 22:00-04:00, pátek-sobota do 06:00 s povolením.
+6.2 Hluk nesmí překročit 65 dB v noci (22:00-06:00) u sousedních budov.
+6.3 Povinná ozvučná izolace stěn, stropů a oken - certifikát akustika.
+6.4 Vstup pouze od 21 let, kontrola ID´s u vchodu, VIP zóny max 20% kapacity.
+6.5 Bezpečnost: 1 pracovník ochranky na 20 hostů, kamerový systém dle uvážení provozovatele.
+
+### ČLÁNEK VII. – Kapacitní a bezpečnostní limity
+
+7.1 Noční kluby: max 50 osob v interiéru, 100 venkovní.
+7.2 Event haly: max 200 osob, venkovní eventy max 500 osob.
+7.3 Povinné: protipožární systém, zdravotnická pohotovost nad 100 osob.
+7.4 Alkoholová licence povinná, uzavírka prodej 01:00 (02:00 víkendy).
+7.5 Zákaz pyrotechniky, laser show nad oční bezpečnostní limit, stroboskopů pro epileptiky.
+
+### ČLÁNEK VIII. – Sankce
+
+8.1 Provoz bez NEL: okamžité uzavření a pokuta do 15 000 $.
+8.2 Překročení hluku pokuta do 3 000 $ za každé měření nad limit.
+8.3 Porušení bezpečnosti (přeplněnost, chybějící ochrana): odebrání NEL na 30 dní a 10 000 $.
+8.4 Opakované porušení nebo nebezpečí veřejnosti: trvalé odebrání NEL, pokuta 50 000 $ a zahájení trestního stíhání.
+8.5 Nelegální afterparty: 20 000 $ a zákaz pořádání eventů na dobu do 6 měsíců.
+
+### ČLÁNEK IX. – Závěrečná ustanovení
+
+9.1 Tato vyhláška nabývá účinnosti dnem jejího vydání a nabývá okamžité platnosti.
+9.2 Je závazná pro všechny provozovatele nočních klubů a pořadatele eventů na území státu San Andreas.
+
+---
 
 # ČÁST 16 – DODATKY K ÚSTAVĚ STÁTU SAN ANDREAS
 
